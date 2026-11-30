@@ -1,0 +1,979 @@
+{
+  "version": 2,
+  "report_timezone": "UTC",
+  "delivery_timezone": "Asia/Almaty",
+  "delivery_time": "09:00",
+  "apps": [
+    {
+      "id": "hemily",
+      "name": "Hemily",
+      "short": "H",
+      "color": "#e46b55",
+      "identity": "Аккаунт; установки отдельно",
+      "activation": "Инструментальная v1: сохранённый виджет ИЛИ подключённый сервис. Разговорная активация: первый подтверждённый завершённый обмен; показываем отдельно.",
+      "value": "Повторное успешное действие с инструментом; app_open отдельно.",
+      "cohort": "Первая подтверждённая активация; рабочее окно активации 7 дней. D1/D7/D30 — календарные UTC.",
+      "note": "Старые activation_count/rate сохраняют смысл v1. Разговорная ветка activation_v2 использует conversation_result_reached(conversation_v1), а не отсутствие предложенного product_activation_completed. Общий союз веток не рассчитывается без полного покрытия и дедупликации по аккаунту. TestFlight отделён от production.",
+      "link": "https://us.posthog.com/project/706459/dashboard/2365262",
+      "namespace": "com.hemily.hub",
+      "metrics": [
+        {
+          "id": "first_opens",
+          "label": "Первые открытия",
+          "group": "Привлечение",
+          "unit": "count",
+          "meaning": "Первые наблюдаемые открытия. Установки App Store считаются отдельно.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "installs",
+          "label": "Установки",
+          "group": "Привлечение",
+          "unit": "count",
+          "meaning": "Установки из App Store Connect / проверенного источника атрибуции.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "activation_count",
+          "label": "Инструментальные активации · v1",
+          "group": "Инструментальная активация · v1",
+          "unit": "count",
+          "meaning": "Уникальные первые подтверждённые активации по определению приложения.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "activation_rate",
+          "label": "Конверсия инструментов · v1",
+          "group": "Инструментальная активация · v1",
+          "unit": "percent",
+          "meaning": "Активированные / подходящая зрелая когорта. Указать вход, окно и единицу.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "dau",
+          "label": "DAU с полезным действием",
+          "group": "Использование",
+          "unit": "count",
+          "meaning": "Уникальные идентичности с полезным действием за полный день UTC.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "wau",
+          "label": "WAU с полезным действием",
+          "group": "Использование",
+          "unit": "count",
+          "meaning": "Уникальные идентичности за последние 7 полных дней UTC.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "mau",
+          "label": "MAU с полезным действием",
+          "group": "Использование",
+          "unit": "count",
+          "meaning": "Уникальные идентичности за календарный месяц UTC до даты снимка. Неполный месяц (MTD) не сравнивать с полным; указывать точные границы.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "dau_mau",
+          "label": "DAU / MAU",
+          "group": "Использование",
+          "unit": "percent",
+          "meaning": "DAU / MAU с одинаковыми фильтрами и определением полезной активности.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "retention_d1",
+          "label": "Удержание D1",
+          "group": "Удержание",
+          "unit": "percent",
+          "meaning": "Возврат к полезному действию ровно на следующий календарный день UTC; только зрелые когорты.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "retention_d7",
+          "label": "Удержание D7",
+          "group": "Удержание",
+          "unit": "percent",
+          "meaning": "Возврат к полезному действию ровно на 7-й день UTC; только зрелые когорты.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "retention_d30",
+          "label": "Удержание D30",
+          "group": "Удержание",
+          "unit": "percent",
+          "meaning": "Возврат к полезному действию ровно на 30-й день UTC; только зрелые когорты.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "repeat_7d",
+          "label": "Повторная польза за 7 дней",
+          "group": "Удержание",
+          "unit": "percent",
+          "meaning": "Доля активированных, повторивших полезное действие в дни 1–7. В знаменателе все зрелые активированные, включая нулевых.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "purchase_intents",
+          "label": "Намерение купить",
+          "group": "Монетизация",
+          "unit": "count",
+          "meaning": "Уникальные пользователи, начавшие покупку; отделить от подтверждённой оплаты.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "client_purchases",
+          "label": "Покупки по ответу SDK",
+          "group": "Монетизация",
+          "unit": "count",
+          "meaning": "Клиентский ответ purchased. Не подтверждает выручку или продление.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "purchase_conversion",
+          "label": "Конверсия в клиентскую покупку",
+          "group": "Монетизация",
+          "unit": "percent",
+          "meaning": "Покупатели по ответу SDK / увидевшие предложение или открывшие пейволл. Указать конкретный знаменатель.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "verified_purchases",
+          "label": "Подтверждённые оплаты",
+          "group": "Монетизация",
+          "unit": "count",
+          "meaning": "Уникальные проверенные транзакции из платёжного источника, с дедупликацией.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "revenue",
+          "label": "Подтверждённая выручка",
+          "group": "Монетизация",
+          "unit": "money",
+          "meaning": "Из проверенных транзакций. Указать валюту, gross/net и период; не смешивать валюты.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "renewals",
+          "label": "Продления подписок",
+          "group": "Монетизация",
+          "unit": "count",
+          "meaning": "Подтверждённые продления из платёжного источника.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "spend",
+          "label": "Расход на рекламу",
+          "group": "Привлечение",
+          "unit": "money",
+          "meaning": "Фактический расход из Meta / рекламной системы. Указать валюту и часовой пояс аккаунта.",
+          "event": null,
+          "direction": "neutral"
+        },
+        {
+          "id": "cpi",
+          "label": "Стоимость установки",
+          "group": "Привлечение",
+          "unit": "money",
+          "meaning": "Расход / атрибутированные установки в согласованном окне. Только с проверенной атрибуцией.",
+          "event": null,
+          "direction": "down"
+        },
+        {
+          "id": "cpa",
+          "label": "Стоимость активации",
+          "group": "Привлечение",
+          "unit": "money",
+          "meaning": "Расход / атрибутированные активации. Импорт расходов без связи с пользователями недостаточен.",
+          "event": null,
+          "direction": "down"
+        },
+        {
+          "id": "widgets_created",
+          "label": "Создано виджетов",
+          "group": "Активация",
+          "unit": "count",
+          "meaning": "Только подтверждённое сохранённое создание, не изменение существующего виджета.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "services_connected",
+          "label": "Подключено сервисов",
+          "group": "Активация",
+          "unit": "count",
+          "meaning": "Успешная авторизация и сохранённое подключение, не запуск OAuth.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "activation_overlap",
+          "label": "Обе ветки активации",
+          "group": "Активация",
+          "unit": "count",
+          "meaning": "Аккаунты с созданием виджета и подключением сервиса; не суммировать с объединением.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "tool_results",
+          "label": "Успешные действия инструментов",
+          "group": "Использование",
+          "unit": "count",
+          "meaning": "Подтверждённый терминальный результат. Старый widget_state_committed — отдельный узкий результат.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "same_tool_repeat",
+          "label": "Повтор того же инструмента",
+          "group": "Удержание",
+          "unit": "percent",
+          "meaning": "Повтор по одобренному непрозрачному tool_ref; без названий и пользовательского текста.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "app_days_7d",
+          "label": "Дни открытия в первую неделю",
+          "group": "Удержание",
+          "unit": "days",
+          "meaning": "Среднее число уникальных дней открытия за дни 0–6 после активации; зрелые аккаунты, включая нулевых.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "tool_days_7d",
+          "label": "Дни полезных действий за неделю",
+          "group": "Удержание",
+          "unit": "days",
+          "meaning": "Среднее уникальных дней успешного использования инструментов за дни 0–6; включая нулевых.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "welcome_completion",
+          "label": "Завершение Welcome",
+          "group": "Воронки",
+          "unit": "percent",
+          "meaning": "Дошли до чата / начали Welcome. Промежуточный шаг, не активация.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "text_success",
+          "label": "Успешный текстовый ответ",
+          "group": "Воронки",
+          "unit": "percent",
+          "meaning": "Завершённый ответ на запрос пользователя / отправленные запросы; приветствия исключены.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "voice_success",
+          "label": "Успешный голосовой ответ",
+          "group": "Воронки",
+          "unit": "percent",
+          "meaning": "Первый полный проигранный ответ на реплику / пользовательские голосовые запросы. Соединение считать отдельно.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "conversation_activation_count",
+          "label": "Первые разговорные активации",
+          "group": "Разговорная активация",
+          "unit": "count",
+          "meaning": "Первый подтверждённый завершённый обмен на аккаунт: conversation_result_reached, definition_version=conversation_v1, result_kind=completed_exchange. Отдельная ветка activation_v2; история инструментальной v1 не меняется.",
+          "event": "conversation_result_reached",
+          "direction": "up"
+        },
+        {
+          "id": "conversation_activation_rate",
+          "label": "Конверсия в разговорную активацию",
+          "group": "Разговорная активация",
+          "unit": "percent",
+          "meaning": "Первое наблюдаемое account_active(activity_kind=opened) → первый завершённый обмен за 7×24ч. Только зрелые аккаунтные когорты и положительный знаменатель. Не конверсия установки в аккаунт.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "conversation_results",
+          "label": "Завершённые обмены репликами",
+          "group": "Разговорная активация",
+          "unit": "count",
+          "meaning": "События conversation_result_reached(conversation_v1, completed_exchange): показанный финальный текстовый ответ либо полностью проигранный сопоставленный голосовой ответ. Приветствие, partial, отмена и соединение не считаются.",
+          "event": "conversation_result_reached",
+          "direction": "up"
+        },
+        {
+          "id": "conversation_wau",
+          "label": "WAU завершённых разговоров",
+          "group": "Разговорная активация",
+          "unit": "count",
+          "meaning": "Уникальные аккаунты с подтверждённым завершённым обменом за 7 полных дней UTC. Не объединять с инструментальной активностью или TestFlight.",
+          "event": "conversation_result_reached",
+          "direction": "up"
+        }
+      ],
+      "product_goal": {
+        "title": "Первая польза и повторное использование",
+        "outcome": "Получить результат в разговоре или инструменте, а затем вернуться за повторной пользой.",
+        "funnel": [
+          "Вход в приложение",
+          "Первый результат: разговор ИЛИ созданный виджет / подключённый сервис",
+          "Повторная польза",
+          "Возврат на 1-й, 7-й и 30-й день"
+        ],
+        "context": "Разговорная и инструментальная ветки учитываются отдельно. Сейчас разговорная ветка проверяется в TestFlight."
+      }
+    },
+    {
+      "id": "fit_journal",
+      "name": "Fit Journal",
+      "short": "F",
+      "color": "#8065cf",
+      "identity": "Псевдоним аккаунта",
+      "activation": "Первая запись подхода — первая польза. Сильный сигнал: вторая отдельная тренировка в течение 7 дней.",
+      "value": "Записанный подход: fit_journal_set_logged.",
+      "cohort": "Первый set_logged → повторные set_logged на D1/D7/D30. Сильная активация F1 из SQL — отдельная метрика.",
+      "note": "F1 считает первое упражнение в двух различных слотах тренировок. PostHog фильтрует идентификаторы слотов: не подменять это просто двумя exercise_added. Исторический Firebase F4 на exercise_added хранить отдельно от set_logged-удержания.",
+      "link": "https://us.posthog.com/project/706459",
+      "productApp": "fit_journal",
+      "eventPrefix": "fit_journal_",
+      "metrics": [
+        {
+          "id": "first_opens",
+          "label": "Первые открытия",
+          "group": "Привлечение",
+          "unit": "count",
+          "meaning": "Первые наблюдаемые открытия. Установки App Store считаются отдельно.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "installs",
+          "label": "Установки",
+          "group": "Привлечение",
+          "unit": "count",
+          "meaning": "Установки из App Store Connect / проверенного источника атрибуции.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "activation_count",
+          "label": "Активации",
+          "group": "Активация",
+          "unit": "count",
+          "meaning": "Уникальные первые подтверждённые активации по определению приложения.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "activation_rate",
+          "label": "Конверсия в активацию",
+          "group": "Активация",
+          "unit": "percent",
+          "meaning": "Активированные / подходящая зрелая когорта. Указать вход, окно и единицу.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "dau",
+          "label": "DAU с полезным действием",
+          "group": "Использование",
+          "unit": "count",
+          "meaning": "Уникальные идентичности с полезным действием за полный день UTC.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "wau",
+          "label": "WAU с полезным действием",
+          "group": "Использование",
+          "unit": "count",
+          "meaning": "Уникальные идентичности за последние 7 полных дней UTC.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "mau",
+          "label": "MAU с полезным действием",
+          "group": "Использование",
+          "unit": "count",
+          "meaning": "Уникальные идентичности за календарный месяц UTC до даты снимка. Неполный месяц (MTD) не сравнивать с полным; указывать точные границы.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "dau_mau",
+          "label": "DAU / MAU",
+          "group": "Использование",
+          "unit": "percent",
+          "meaning": "DAU / MAU с одинаковыми фильтрами и определением полезной активности.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "retention_d1",
+          "label": "Удержание D1",
+          "group": "Удержание",
+          "unit": "percent",
+          "meaning": "Возврат к полезному действию ровно на следующий календарный день UTC; только зрелые когорты.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "retention_d7",
+          "label": "Удержание D7",
+          "group": "Удержание",
+          "unit": "percent",
+          "meaning": "Возврат к полезному действию ровно на 7-й день UTC; только зрелые когорты.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "retention_d30",
+          "label": "Удержание D30",
+          "group": "Удержание",
+          "unit": "percent",
+          "meaning": "Возврат к полезному действию ровно на 30-й день UTC; только зрелые когорты.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "repeat_7d",
+          "label": "Повторная польза за 7 дней",
+          "group": "Удержание",
+          "unit": "percent",
+          "meaning": "Доля активированных, повторивших полезное действие в дни 1–7. В знаменателе все зрелые активированные, включая нулевых.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "purchase_intents",
+          "label": "Намерение купить",
+          "group": "Монетизация",
+          "unit": "count",
+          "meaning": "Уникальные пользователи, начавшие покупку; отделить от подтверждённой оплаты.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "client_purchases",
+          "label": "Покупки по ответу SDK",
+          "group": "Монетизация",
+          "unit": "count",
+          "meaning": "Клиентский ответ purchased. Не подтверждает выручку или продление.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "purchase_conversion",
+          "label": "Конверсия в клиентскую покупку",
+          "group": "Монетизация",
+          "unit": "percent",
+          "meaning": "Покупатели по ответу SDK / увидевшие предложение или открывшие пейволл. Указать конкретный знаменатель.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "verified_purchases",
+          "label": "Подтверждённые оплаты",
+          "group": "Монетизация",
+          "unit": "count",
+          "meaning": "Уникальные проверенные транзакции из платёжного источника, с дедупликацией.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "revenue",
+          "label": "Подтверждённая выручка",
+          "group": "Монетизация",
+          "unit": "money",
+          "meaning": "Из проверенных транзакций. Указать валюту, gross/net и период; не смешивать валюты.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "renewals",
+          "label": "Продления подписок",
+          "group": "Монетизация",
+          "unit": "count",
+          "meaning": "Подтверждённые продления из платёжного источника.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "spend",
+          "label": "Расход на рекламу",
+          "group": "Привлечение",
+          "unit": "money",
+          "meaning": "Фактический расход из Meta / рекламной системы. Указать валюту и часовой пояс аккаунта.",
+          "event": null,
+          "direction": "neutral"
+        },
+        {
+          "id": "cpi",
+          "label": "Стоимость установки",
+          "group": "Привлечение",
+          "unit": "money",
+          "meaning": "Расход / атрибутированные установки в согласованном окне. Только с проверенной атрибуцией.",
+          "event": null,
+          "direction": "down"
+        },
+        {
+          "id": "cpa",
+          "label": "Стоимость активации",
+          "group": "Привлечение",
+          "unit": "money",
+          "meaning": "Расход / атрибутированные активации. Импорт расходов без связи с пользователями недостаточен.",
+          "event": null,
+          "direction": "down"
+        },
+        {
+          "id": "registrations",
+          "label": "Новые аккаунты",
+          "group": "Воронки",
+          "unit": "count",
+          "meaning": "sign_in с is_new_user=true. Не считать восстановленный вход новой регистрацией.",
+          "event": "fit_journal_sign_in",
+          "direction": "up"
+        },
+        {
+          "id": "first_exercise",
+          "label": "Первое упражнение",
+          "group": "Воронки",
+          "unit": "count",
+          "meaning": "exercise_added first_in_slot=true; это промежуточный шаг, не завершённая тренировка.",
+          "event": "fit_journal_exercise_added",
+          "direction": "up"
+        },
+        {
+          "id": "sets_logged",
+          "label": "Записанные подходы",
+          "group": "Использование",
+          "unit": "count",
+          "meaning": "Успешно записанные подходы; повторы событий не превращать в уникальных пользователей.",
+          "event": "fit_journal_set_logged",
+          "direction": "up"
+        },
+        {
+          "id": "workouts_completed",
+          "label": "Завершённые сессии",
+          "group": "Использование",
+          "unit": "count",
+          "meaning": "Проверить реальный триггер workout_session_end и наличие подходов; пустые сессии отдельно.",
+          "event": "fit_journal_workout_session_end",
+          "direction": "up"
+        },
+        {
+          "id": "second_workout_7d",
+          "label": "Вторая тренировка за 7 дней",
+          "group": "Активация",
+          "unit": "percent",
+          "meaning": "Второй отличный слот в 7×24 часа после первого; зрелые пользователи. Нужен источник с корректным различением слотов.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "paywall_shown",
+          "label": "Показы пейволла",
+          "group": "Воронки",
+          "unit": "count",
+          "meaning": "Реальный показ paywall_shown, а не запрос показа.",
+          "event": "fit_journal_paywall_shown",
+          "direction": "up"
+        },
+        {
+          "id": "rc_transaction_events",
+          "label": "Факты подписок RevenueCat",
+          "group": "RevenueCat · наблюдения",
+          "unit": "count",
+          "meaning": "Полученные subscription_transaction из RevenueCat CustomerInfo. Наблюдения, а не глобально уникальные транзакции: дедупликация локальна на установку, при долгом отсутствии виден последний период.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "rc_initial_events",
+          "label": "Первые периоды RevenueCat",
+          "group": "RevenueCat · наблюдения",
+          "unit": "count",
+          "meaning": "subscription_transaction(transaction_kind=initial), включая trial. Не означает число первых платных списаний.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "rc_renewal_events",
+          "label": "Наблюдения продлений RevenueCat",
+          "group": "RevenueCat · наблюдения",
+          "unit": "count",
+          "meaning": "subscription_transaction(transaction_kind=renewal). Не полный реестр продлений: приложение сообщает последний доступный период при открытии.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "rc_trial_events",
+          "label": "Пробные периоды RevenueCat",
+          "group": "RevenueCat · наблюдения",
+          "unit": "count",
+          "meaning": "subscription_transaction(period_type=trial). Пробный период не является оплатой.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "rc_priced_events",
+          "label": "Факты RevenueCat с суммой",
+          "group": "RevenueCat · наблюдения",
+          "unit": "count",
+          "meaning": "subscription_transaction с revenue>0 и валютой ISO 4217. Суммы показаны ниже раздельно по валютам, без конвертации и общего денежного итога.",
+          "event": null,
+          "direction": "up"
+        }
+      ],
+      "product_goal": {
+        "title": "Привычка вести дневник тренировок",
+        "outcome": "После первой записи подхода провести вторую отдельную тренировку за 7 дней и продолжать вести дневник.",
+        "funnel": [
+          "Первое открытие",
+          "Первый записанный подход",
+          "Вторая отдельная тренировка за 7 дней",
+          "Возврат на 1-й, 7-й и 30-й день"
+        ],
+        "context": "Первый подход — первая польза. Две отдельные тренировки — более сильный сигнал привычки; число подходов его не заменяет."
+      }
+    },
+    {
+      "id": "stock_pulse",
+      "name": "Stock Pulse",
+      "short": "S",
+      "color": "#25866a",
+      "identity": "SDK-идентичность установки; не человек",
+      "activation": "app_opened → signal_detail_opened → signal_detail_loaded в течение 1 суток, в указанном порядке.",
+      "value": "Успешно загруженные детали сигнала: stock_pulse_signal_detail_loaded.",
+      "cohort": "Первое signal_detail_loaded → повтор на D1/D7/D30 UTC; зрелые SDK-идентичности.",
+      "note": "Просмотр сигнала измеряет получение информации. Торговая прибыль не измеряется. Нет регистрации; переустановка и отзыв согласия могут менять идентичность.",
+      "link": "https://us.posthog.com/project/706459",
+      "productApp": "stock_pulse",
+      "eventPrefix": "stock_pulse_",
+      "metrics": [
+        {
+          "id": "first_opens",
+          "label": "Первые открытия",
+          "group": "Привлечение",
+          "unit": "count",
+          "meaning": "Первые наблюдаемые открытия. Установки App Store считаются отдельно.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "installs",
+          "label": "Установки",
+          "group": "Привлечение",
+          "unit": "count",
+          "meaning": "Установки из App Store Connect / проверенного источника атрибуции.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "activation_count",
+          "label": "Активации",
+          "group": "Активация",
+          "unit": "count",
+          "meaning": "Уникальные первые подтверждённые активации по определению приложения.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "activation_rate",
+          "label": "Конверсия в активацию",
+          "group": "Активация",
+          "unit": "percent",
+          "meaning": "Активированные / подходящая зрелая когорта. Указать вход, окно и единицу.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "dau",
+          "label": "DAU с полезным действием",
+          "group": "Использование",
+          "unit": "count",
+          "meaning": "Уникальные идентичности с полезным действием за полный день UTC.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "wau",
+          "label": "WAU с полезным действием",
+          "group": "Использование",
+          "unit": "count",
+          "meaning": "Уникальные идентичности за последние 7 полных дней UTC.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "mau",
+          "label": "MAU с полезным действием",
+          "group": "Использование",
+          "unit": "count",
+          "meaning": "Уникальные идентичности за календарный месяц UTC до даты снимка. Неполный месяц (MTD) не сравнивать с полным; указывать точные границы.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "dau_mau",
+          "label": "DAU / MAU",
+          "group": "Использование",
+          "unit": "percent",
+          "meaning": "DAU / MAU с одинаковыми фильтрами и определением полезной активности.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "retention_d1",
+          "label": "Удержание D1",
+          "group": "Удержание",
+          "unit": "percent",
+          "meaning": "Возврат к полезному действию ровно на следующий календарный день UTC; только зрелые когорты.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "retention_d7",
+          "label": "Удержание D7",
+          "group": "Удержание",
+          "unit": "percent",
+          "meaning": "Возврат к полезному действию ровно на 7-й день UTC; только зрелые когорты.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "retention_d30",
+          "label": "Удержание D30",
+          "group": "Удержание",
+          "unit": "percent",
+          "meaning": "Возврат к полезному действию ровно на 30-й день UTC; только зрелые когорты.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "repeat_7d",
+          "label": "Повторная польза за 7 дней",
+          "group": "Удержание",
+          "unit": "percent",
+          "meaning": "Доля активированных, повторивших полезное действие в дни 1–7. В знаменателе все зрелые активированные, включая нулевых.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "purchase_intents",
+          "label": "Намерение купить",
+          "group": "Монетизация",
+          "unit": "count",
+          "meaning": "Уникальные пользователи, начавшие покупку; отделить от подтверждённой оплаты.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "client_purchases",
+          "label": "Покупки по ответу SDK",
+          "group": "Монетизация",
+          "unit": "count",
+          "meaning": "Клиентский ответ purchased. Не подтверждает выручку или продление.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "purchase_conversion",
+          "label": "Конверсия в клиентскую покупку",
+          "group": "Монетизация",
+          "unit": "percent",
+          "meaning": "Покупатели по ответу SDK / увидевшие предложение или открывшие пейволл. Указать конкретный знаменатель.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "verified_purchases",
+          "label": "Подтверждённые оплаты",
+          "group": "Монетизация",
+          "unit": "count",
+          "meaning": "Уникальные проверенные транзакции из платёжного источника, с дедупликацией.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "revenue",
+          "label": "Подтверждённая выручка",
+          "group": "Монетизация",
+          "unit": "money",
+          "meaning": "Из проверенных транзакций. Указать валюту, gross/net и период; не смешивать валюты.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "renewals",
+          "label": "Продления подписок",
+          "group": "Монетизация",
+          "unit": "count",
+          "meaning": "Подтверждённые продления из платёжного источника.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "spend",
+          "label": "Расход на рекламу",
+          "group": "Привлечение",
+          "unit": "money",
+          "meaning": "Фактический расход из Meta / рекламной системы. Указать валюту и часовой пояс аккаунта.",
+          "event": null,
+          "direction": "neutral"
+        },
+        {
+          "id": "cpi",
+          "label": "Стоимость установки",
+          "group": "Привлечение",
+          "unit": "money",
+          "meaning": "Расход / атрибутированные установки в согласованном окне. Только с проверенной атрибуцией.",
+          "event": null,
+          "direction": "down"
+        },
+        {
+          "id": "cpa",
+          "label": "Стоимость активации",
+          "group": "Привлечение",
+          "unit": "money",
+          "meaning": "Расход / атрибутированные активации. Импорт расходов без связи с пользователями недостаточен.",
+          "event": null,
+          "direction": "down"
+        },
+        {
+          "id": "feed_loaded",
+          "label": "Загрузки ленты",
+          "group": "Воронки",
+          "unit": "count",
+          "meaning": "Успешные запросы ленты; повторная загрузка не равна новому пользователю.",
+          "event": "stock_pulse_feed_loaded",
+          "direction": "up"
+        },
+        {
+          "id": "details_opened",
+          "label": "Открытия деталей",
+          "group": "Воронки",
+          "unit": "count",
+          "meaning": "Начатая загрузка детали.",
+          "event": "stock_pulse_signal_detail_opened",
+          "direction": "up"
+        },
+        {
+          "id": "details_loaded",
+          "label": "Загруженные детали",
+          "group": "Использование",
+          "unit": "count",
+          "meaning": "Текущая неотменённая деталь успешно загружена.",
+          "event": "stock_pulse_signal_detail_loaded",
+          "direction": "up"
+        },
+        {
+          "id": "detail_success_rate",
+          "label": "Успех загрузки деталей",
+          "group": "Воронки",
+          "unit": "percent",
+          "meaning": "Сопоставленные завершения / запросы; простое деление двух счётчиков при ретраях не подходит.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "push_opened",
+          "label": "Открытия уведомлений",
+          "group": "Воронки",
+          "unit": "count",
+          "meaning": "Событие нажатия на уведомление; не доставленное уведомление.",
+          "event": "stock_pulse_push_opened",
+          "direction": "up"
+        },
+        {
+          "id": "push_open_rate",
+          "label": "Доля открытия уведомлений",
+          "group": "Воронки",
+          "unit": "percent",
+          "meaning": "Уникальные открытия / проверенные доставки, с согласованными ID и окном. Сейчас знаменатель не описан.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "rc_transaction_events",
+          "label": "Факты подписок RevenueCat",
+          "group": "RevenueCat · наблюдения",
+          "unit": "count",
+          "meaning": "Полученные subscription_transaction из RevenueCat CustomerInfo. Наблюдения, а не глобально уникальные транзакции: дедупликация локальна на установку, при долгом отсутствии виден последний период.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "rc_initial_events",
+          "label": "Первые периоды RevenueCat",
+          "group": "RevenueCat · наблюдения",
+          "unit": "count",
+          "meaning": "subscription_transaction(transaction_kind=initial), включая trial. Не означает число первых платных списаний.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "rc_renewal_events",
+          "label": "Наблюдения продлений RevenueCat",
+          "group": "RevenueCat · наблюдения",
+          "unit": "count",
+          "meaning": "subscription_transaction(transaction_kind=renewal). Не полный реестр продлений: приложение сообщает последний доступный период при открытии.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "rc_trial_events",
+          "label": "Пробные периоды RevenueCat",
+          "group": "RevenueCat · наблюдения",
+          "unit": "count",
+          "meaning": "subscription_transaction(period_type=trial). Пробный период не является оплатой.",
+          "event": null,
+          "direction": "up"
+        },
+        {
+          "id": "rc_priced_events",
+          "label": "Факты RevenueCat с суммой",
+          "group": "RevenueCat · наблюдения",
+          "unit": "count",
+          "meaning": "subscription_transaction с revenue>0 и валютой ISO 4217. Суммы показаны ниже раздельно по валютам, без конвертации и общего денежного итога.",
+          "event": null,
+          "direction": "up"
+        }
+      ],
+      "product_goal": {
+        "title": "Просмотр сигналов и возвращение за информацией",
+        "outcome": "После открытия приложения получить данные по сигналу за сутки, затем возвращаться за новой информацией.",
+        "funnel": [
+          "Открытие приложения",
+          "Открытие сигнала",
+          "Успешная загрузка данных за 24 часа",
+          "Повторные просмотры и возврат"
+        ],
+        "context": "Воронка проходит шаги по порядку. Польза здесь — получение информации; торговая прибыль не измеряется."
+      }
+    }
+  ]
+}

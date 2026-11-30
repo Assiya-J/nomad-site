@@ -1,0 +1,1632 @@
+{
+  "schema_version": 1,
+  "source": "Meta Marketing API",
+  "currency": "USD",
+  "timezone": "America/Los_Angeles",
+  "account_id": "act_1837215140643072",
+  "account_name": "1837215140643072",
+  "fetched_at": "2026-11-30T10:57:09.442967+00:00",
+  "since": "2026-11-16",
+  "until": "2026-11-30",
+  "account_today": "2026-11-30",
+  "complete_through": "2026-11-29",
+  "products": [
+    {
+      "name": "Hemily",
+      "result": "app_installs",
+      "label": "Установки Meta",
+      "cost": "CPI"
+    },
+    {
+      "name": "Fit Journal",
+      "result": "app_installs",
+      "label": "Установки Meta",
+      "cost": "CPI"
+    },
+    {
+      "name": "Stock Pulse",
+      "result": "app_installs",
+      "label": "Установки Meta",
+      "cost": "CPI"
+    },
+    {
+      "name": "Hum",
+      "result": "leads",
+      "label": "Лиды Meta",
+      "cost": "CPL"
+    },
+    {
+      "name": "Algopelago",
+      "result": "link_clicks",
+      "label": "Клики по ссылке",
+      "cost": "CPC"
+    },
+    {
+      "name": "Other",
+      "result": null,
+      "label": "Цель не классифицирована",
+      "cost": null
+    }
+  ],
+  "rows": [
+    {
+      "date": "2026-11-16",
+      "product": "Fit Journal",
+      "platform": "facebook",
+      "spend_cents": 209,
+      "impressions": 92,
+      "link_clicks": 6,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-16",
+      "product": "Fit Journal",
+      "platform": "instagram",
+      "spend_cents": 961,
+      "impressions": 333,
+      "link_clicks": 8,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-16",
+      "product": "Fit Journal",
+      "platform": "unknown",
+      "spend_cents": 29,
+      "impressions": 23,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-16",
+      "product": "Hum",
+      "platform": "audience_network",
+      "spend_cents": 85,
+      "impressions": 18,
+      "link_clicks": 1,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-16",
+      "product": "Hum",
+      "platform": "facebook",
+      "spend_cents": 985,
+      "impressions": 189,
+      "link_clicks": 17,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-16",
+      "product": "Hum",
+      "platform": "instagram",
+      "spend_cents": 172,
+      "impressions": 72,
+      "link_clicks": 1,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-16",
+      "product": "Hum",
+      "platform": "threads",
+      "spend_cents": 4,
+      "impressions": 1,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-16",
+      "product": "Stock Pulse",
+      "platform": "facebook",
+      "spend_cents": 373,
+      "impressions": 172,
+      "link_clicks": 3,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-16",
+      "product": "Stock Pulse",
+      "platform": "instagram",
+      "spend_cents": 717,
+      "impressions": 177,
+      "link_clicks": 2,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-16",
+      "product": "Stock Pulse",
+      "platform": "unknown",
+      "spend_cents": 1,
+      "impressions": 1,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-17",
+      "product": "Fit Journal",
+      "platform": "facebook",
+      "spend_cents": 278,
+      "impressions": 102,
+      "link_clicks": 1,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-17",
+      "product": "Fit Journal",
+      "platform": "instagram",
+      "spend_cents": 727,
+      "impressions": 311,
+      "link_clicks": 5,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-17",
+      "product": "Fit Journal",
+      "platform": "unknown",
+      "spend_cents": 19,
+      "impressions": 13,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-17",
+      "product": "Hum",
+      "platform": "audience_network",
+      "spend_cents": 12,
+      "impressions": 6,
+      "link_clicks": 3,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-17",
+      "product": "Hum",
+      "platform": "facebook",
+      "spend_cents": 647,
+      "impressions": 133,
+      "link_clicks": 10,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-17",
+      "product": "Hum",
+      "platform": "instagram",
+      "spend_cents": 174,
+      "impressions": 64,
+      "link_clicks": 4,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-17",
+      "product": "Hum",
+      "platform": "threads",
+      "spend_cents": 5,
+      "impressions": 2,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-17",
+      "product": "Stock Pulse",
+      "platform": "facebook",
+      "spend_cents": 215,
+      "impressions": 90,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-17",
+      "product": "Stock Pulse",
+      "platform": "instagram",
+      "spend_cents": 609,
+      "impressions": 193,
+      "link_clicks": 4,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-17",
+      "product": "Stock Pulse",
+      "platform": "unknown",
+      "spend_cents": 24,
+      "impressions": 5,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-18",
+      "product": "Fit Journal",
+      "platform": "facebook",
+      "spend_cents": 140,
+      "impressions": 69,
+      "link_clicks": 3,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-18",
+      "product": "Fit Journal",
+      "platform": "instagram",
+      "spend_cents": 497,
+      "impressions": 214,
+      "link_clicks": 2,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-18",
+      "product": "Fit Journal",
+      "platform": "unknown",
+      "spend_cents": 31,
+      "impressions": 3,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-18",
+      "product": "Hum",
+      "platform": "audience_network",
+      "spend_cents": 15,
+      "impressions": 5,
+      "link_clicks": 1,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-18",
+      "product": "Hum",
+      "platform": "facebook",
+      "spend_cents": 341,
+      "impressions": 54,
+      "link_clicks": 1,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-18",
+      "product": "Hum",
+      "platform": "instagram",
+      "spend_cents": 142,
+      "impressions": 19,
+      "link_clicks": 2,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-18",
+      "product": "Hum",
+      "platform": "threads",
+      "spend_cents": 16,
+      "impressions": 4,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-18",
+      "product": "Stock Pulse",
+      "platform": "facebook",
+      "spend_cents": 242,
+      "impressions": 91,
+      "link_clicks": 1,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-18",
+      "product": "Stock Pulse",
+      "platform": "instagram",
+      "spend_cents": 883,
+      "impressions": 279,
+      "link_clicks": 8,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-18",
+      "product": "Stock Pulse",
+      "platform": "unknown",
+      "spend_cents": 21,
+      "impressions": 5,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-19",
+      "product": "Fit Journal",
+      "platform": "facebook",
+      "spend_cents": 459,
+      "impressions": 156,
+      "link_clicks": 2,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-19",
+      "product": "Fit Journal",
+      "platform": "instagram",
+      "spend_cents": 662,
+      "impressions": 269,
+      "link_clicks": 2,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-19",
+      "product": "Fit Journal",
+      "platform": "unknown",
+      "spend_cents": 6,
+      "impressions": 2,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-19",
+      "product": "Hum",
+      "platform": "audience_network",
+      "spend_cents": 26,
+      "impressions": 4,
+      "link_clicks": 2,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-19",
+      "product": "Hum",
+      "platform": "facebook",
+      "spend_cents": 747,
+      "impressions": 156,
+      "link_clicks": 13,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-19",
+      "product": "Hum",
+      "platform": "instagram",
+      "spend_cents": 337,
+      "impressions": 81,
+      "link_clicks": 4,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-19",
+      "product": "Hum",
+      "platform": "threads",
+      "spend_cents": 5,
+      "impressions": 1,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-19",
+      "product": "Stock Pulse",
+      "platform": "facebook",
+      "spend_cents": 372,
+      "impressions": 87,
+      "link_clicks": 1,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-19",
+      "product": "Stock Pulse",
+      "platform": "instagram",
+      "spend_cents": 735,
+      "impressions": 219,
+      "link_clicks": 2,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-19",
+      "product": "Stock Pulse",
+      "platform": "unknown",
+      "spend_cents": 1,
+      "impressions": 2,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-20",
+      "product": "Fit Journal",
+      "platform": "facebook",
+      "spend_cents": 387,
+      "impressions": 140,
+      "link_clicks": 5,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-20",
+      "product": "Fit Journal",
+      "platform": "instagram",
+      "spend_cents": 733,
+      "impressions": 277,
+      "link_clicks": 4,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-20",
+      "product": "Fit Journal",
+      "platform": "unknown",
+      "spend_cents": 20,
+      "impressions": 5,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-20",
+      "product": "Hum",
+      "platform": "audience_network",
+      "spend_cents": 16,
+      "impressions": 2,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-20",
+      "product": "Hum",
+      "platform": "facebook",
+      "spend_cents": 832,
+      "impressions": 116,
+      "link_clicks": 4,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-20",
+      "product": "Hum",
+      "platform": "instagram",
+      "spend_cents": 278,
+      "impressions": 61,
+      "link_clicks": 5,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-20",
+      "product": "Hum",
+      "platform": "threads",
+      "spend_cents": 8,
+      "impressions": 3,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-20",
+      "product": "Stock Pulse",
+      "platform": "facebook",
+      "spend_cents": 279,
+      "impressions": 94,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-20",
+      "product": "Stock Pulse",
+      "platform": "instagram",
+      "spend_cents": 848,
+      "impressions": 179,
+      "link_clicks": 1,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-20",
+      "product": "Stock Pulse",
+      "platform": "unknown",
+      "spend_cents": 20,
+      "impressions": 3,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-21",
+      "product": "Fit Journal",
+      "platform": "facebook",
+      "spend_cents": 341,
+      "impressions": 136,
+      "link_clicks": 5,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-21",
+      "product": "Fit Journal",
+      "platform": "instagram",
+      "spend_cents": 323,
+      "impressions": 150,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-21",
+      "product": "Fit Journal",
+      "platform": "unknown",
+      "spend_cents": 6,
+      "impressions": 3,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-21",
+      "product": "Hum",
+      "platform": "audience_network",
+      "spend_cents": 10,
+      "impressions": 5,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-21",
+      "product": "Hum",
+      "platform": "facebook",
+      "spend_cents": 431,
+      "impressions": 107,
+      "link_clicks": 5,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-21",
+      "product": "Hum",
+      "platform": "instagram",
+      "spend_cents": 165,
+      "impressions": 45,
+      "link_clicks": 4,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-21",
+      "product": "Hum",
+      "platform": "threads",
+      "spend_cents": 24,
+      "impressions": 5,
+      "link_clicks": 1,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-21",
+      "product": "Stock Pulse",
+      "platform": "facebook",
+      "spend_cents": 438,
+      "impressions": 114,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-21",
+      "product": "Stock Pulse",
+      "platform": "instagram",
+      "spend_cents": 626,
+      "impressions": 160,
+      "link_clicks": 4,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-21",
+      "product": "Stock Pulse",
+      "platform": "unknown",
+      "spend_cents": 12,
+      "impressions": 3,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-22",
+      "product": "Fit Journal",
+      "platform": "facebook",
+      "spend_cents": 843,
+      "impressions": 302,
+      "link_clicks": 5,
+      "app_installs": 4,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-22",
+      "product": "Fit Journal",
+      "platform": "instagram",
+      "spend_cents": 471,
+      "impressions": 203,
+      "link_clicks": 4,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-22",
+      "product": "Fit Journal",
+      "platform": "unknown",
+      "spend_cents": 8,
+      "impressions": 3,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-22",
+      "product": "Hum",
+      "platform": "audience_network",
+      "spend_cents": 83,
+      "impressions": 16,
+      "link_clicks": 4,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-22",
+      "product": "Hum",
+      "platform": "facebook",
+      "spend_cents": 968,
+      "impressions": 169,
+      "link_clicks": 11,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-22",
+      "product": "Hum",
+      "platform": "instagram",
+      "spend_cents": 309,
+      "impressions": 64,
+      "link_clicks": 4,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-22",
+      "product": "Stock Pulse",
+      "platform": "facebook",
+      "spend_cents": 711,
+      "impressions": 161,
+      "link_clicks": 1,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-22",
+      "product": "Stock Pulse",
+      "platform": "instagram",
+      "spend_cents": 498,
+      "impressions": 141,
+      "link_clicks": 1,
+      "app_installs": 2,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-22",
+      "product": "Stock Pulse",
+      "platform": "unknown",
+      "spend_cents": 2,
+      "impressions": 2,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-23",
+      "product": "Fit Journal",
+      "platform": "facebook",
+      "spend_cents": 717,
+      "impressions": 173,
+      "link_clicks": 1,
+      "app_installs": 2,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-23",
+      "product": "Fit Journal",
+      "platform": "instagram",
+      "spend_cents": 796,
+      "impressions": 322,
+      "link_clicks": 6,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-23",
+      "product": "Fit Journal",
+      "platform": "unknown",
+      "spend_cents": 15,
+      "impressions": 12,
+      "link_clicks": 1,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-23",
+      "product": "Hum",
+      "platform": "facebook",
+      "spend_cents": 1198,
+      "impressions": 145,
+      "link_clicks": 12,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-23",
+      "product": "Hum",
+      "platform": "instagram",
+      "spend_cents": 1139,
+      "impressions": 214,
+      "link_clicks": 18,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-23",
+      "product": "Hum",
+      "platform": "threads",
+      "spend_cents": 48,
+      "impressions": 11,
+      "link_clicks": 3,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-23",
+      "product": "Stock Pulse",
+      "platform": "instagram",
+      "spend_cents": 1745,
+      "impressions": 408,
+      "link_clicks": 5,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-24",
+      "product": "Fit Journal",
+      "platform": "facebook",
+      "spend_cents": 1834,
+      "impressions": 509,
+      "link_clicks": 2,
+      "app_installs": 2,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-24",
+      "product": "Fit Journal",
+      "platform": "instagram",
+      "spend_cents": 3497,
+      "impressions": 1281,
+      "link_clicks": 15,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-24",
+      "product": "Fit Journal",
+      "platform": "unknown",
+      "spend_cents": 69,
+      "impressions": 17,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-24",
+      "product": "Hum",
+      "platform": "audience_network",
+      "spend_cents": 45,
+      "impressions": 18,
+      "link_clicks": 2,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-24",
+      "product": "Hum",
+      "platform": "facebook",
+      "spend_cents": 1933,
+      "impressions": 312,
+      "link_clicks": 7,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-24",
+      "product": "Hum",
+      "platform": "instagram",
+      "spend_cents": 2017,
+      "impressions": 361,
+      "link_clicks": 13,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-24",
+      "product": "Hum",
+      "platform": "threads",
+      "spend_cents": 48,
+      "impressions": 15,
+      "link_clicks": 1,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-24",
+      "product": "Stock Pulse",
+      "platform": "instagram",
+      "spend_cents": 5787,
+      "impressions": 1372,
+      "link_clicks": 21,
+      "app_installs": 2,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-25",
+      "product": "Fit Journal",
+      "platform": "facebook",
+      "spend_cents": 3651,
+      "impressions": 872,
+      "link_clicks": 21,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-25",
+      "product": "Fit Journal",
+      "platform": "instagram",
+      "spend_cents": 1990,
+      "impressions": 500,
+      "link_clicks": 12,
+      "app_installs": 2,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-25",
+      "product": "Fit Journal",
+      "platform": "unknown",
+      "spend_cents": 63,
+      "impressions": 25,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-25",
+      "product": "Hemily",
+      "platform": "facebook",
+      "spend_cents": 0,
+      "impressions": 1,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-25",
+      "product": "Hum",
+      "platform": "audience_network",
+      "spend_cents": 141,
+      "impressions": 24,
+      "link_clicks": 5,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-25",
+      "product": "Hum",
+      "platform": "facebook",
+      "spend_cents": 2686,
+      "impressions": 269,
+      "link_clicks": 10,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-25",
+      "product": "Hum",
+      "platform": "instagram",
+      "spend_cents": 1415,
+      "impressions": 246,
+      "link_clicks": 14,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-25",
+      "product": "Hum",
+      "platform": "threads",
+      "spend_cents": 123,
+      "impressions": 14,
+      "link_clicks": 1,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-25",
+      "product": "Hum",
+      "platform": "whatsapp",
+      "spend_cents": 1,
+      "impressions": 1,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-25",
+      "product": "Stock Pulse",
+      "platform": "instagram",
+      "spend_cents": 4825,
+      "impressions": 952,
+      "link_clicks": 15,
+      "app_installs": 2,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-26",
+      "product": "Fit Journal",
+      "platform": "facebook",
+      "spend_cents": 1065,
+      "impressions": 345,
+      "link_clicks": 5,
+      "app_installs": 2,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-26",
+      "product": "Fit Journal",
+      "platform": "instagram",
+      "spend_cents": 2593,
+      "impressions": 1513,
+      "link_clicks": 15,
+      "app_installs": 4,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-26",
+      "product": "Fit Journal",
+      "platform": "unknown",
+      "spend_cents": 483,
+      "impressions": 278,
+      "link_clicks": 2,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-26",
+      "product": "Hum",
+      "platform": "audience_network",
+      "spend_cents": 27,
+      "impressions": 16,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-26",
+      "product": "Hum",
+      "platform": "facebook",
+      "spend_cents": 7000,
+      "impressions": 2810,
+      "link_clicks": 40,
+      "app_installs": 0,
+      "leads": 3
+    },
+    {
+      "date": "2026-11-26",
+      "product": "Hum",
+      "platform": "instagram",
+      "spend_cents": 1580,
+      "impressions": 324,
+      "link_clicks": 13,
+      "app_installs": 0,
+      "leads": 2
+    },
+    {
+      "date": "2026-11-26",
+      "product": "Hum",
+      "platform": "threads",
+      "spend_cents": 37,
+      "impressions": 18,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-26",
+      "product": "Stock Pulse",
+      "platform": "facebook",
+      "spend_cents": 2532,
+      "impressions": 498,
+      "link_clicks": 14,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-26",
+      "product": "Stock Pulse",
+      "platform": "instagram",
+      "spend_cents": 2450,
+      "impressions": 459,
+      "link_clicks": 8,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-26",
+      "product": "Stock Pulse",
+      "platform": "unknown",
+      "spend_cents": 263,
+      "impressions": 69,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-27",
+      "product": "Fit Journal",
+      "platform": "facebook",
+      "spend_cents": 1816,
+      "impressions": 461,
+      "link_clicks": 9,
+      "app_installs": 4,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-27",
+      "product": "Fit Journal",
+      "platform": "instagram",
+      "spend_cents": 1510,
+      "impressions": 432,
+      "link_clicks": 4,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-27",
+      "product": "Fit Journal",
+      "platform": "unknown",
+      "spend_cents": 7,
+      "impressions": 4,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-27",
+      "product": "Hemily",
+      "platform": "audience_network",
+      "spend_cents": 1,
+      "impressions": 1,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-27",
+      "product": "Hemily",
+      "platform": "facebook",
+      "spend_cents": 6,
+      "impressions": 3,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-27",
+      "product": "Hemily",
+      "platform": "instagram",
+      "spend_cents": 31,
+      "impressions": 10,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-27",
+      "product": "Hum",
+      "platform": "audience_network",
+      "spend_cents": 65,
+      "impressions": 5,
+      "link_clicks": 1,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-27",
+      "product": "Hum",
+      "platform": "facebook",
+      "spend_cents": 4485,
+      "impressions": 402,
+      "link_clicks": 23,
+      "app_installs": 0,
+      "leads": 8
+    },
+    {
+      "date": "2026-11-27",
+      "product": "Hum",
+      "platform": "instagram",
+      "spend_cents": 866,
+      "impressions": 135,
+      "link_clicks": 8,
+      "app_installs": 0,
+      "leads": 2
+    },
+    {
+      "date": "2026-11-27",
+      "product": "Stock Pulse",
+      "platform": "facebook",
+      "spend_cents": 2159,
+      "impressions": 546,
+      "link_clicks": 5,
+      "app_installs": 2,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-27",
+      "product": "Stock Pulse",
+      "platform": "instagram",
+      "spend_cents": 2019,
+      "impressions": 409,
+      "link_clicks": 3,
+      "app_installs": 4,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-27",
+      "product": "Stock Pulse",
+      "platform": "unknown",
+      "spend_cents": 28,
+      "impressions": 9,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-28",
+      "product": "Fit Journal",
+      "platform": "facebook",
+      "spend_cents": 3251,
+      "impressions": 740,
+      "link_clicks": 16,
+      "app_installs": 8,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-28",
+      "product": "Fit Journal",
+      "platform": "instagram",
+      "spend_cents": 3366,
+      "impressions": 1032,
+      "link_clicks": 18,
+      "app_installs": 4,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-28",
+      "product": "Fit Journal",
+      "platform": "unknown",
+      "spend_cents": 45,
+      "impressions": 10,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-28",
+      "product": "Hemily",
+      "platform": "audience_network",
+      "spend_cents": 5091,
+      "impressions": 2434,
+      "link_clicks": 842,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-28",
+      "product": "Hemily",
+      "platform": "facebook",
+      "spend_cents": 4397,
+      "impressions": 1695,
+      "link_clicks": 42,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-28",
+      "product": "Hemily",
+      "platform": "instagram",
+      "spend_cents": 7304,
+      "impressions": 3283,
+      "link_clicks": 54,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-28",
+      "product": "Hemily",
+      "platform": "threads",
+      "spend_cents": 1,
+      "impressions": 1,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-28",
+      "product": "Hemily",
+      "platform": "unknown",
+      "spend_cents": 18,
+      "impressions": 13,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-28",
+      "product": "Hemily",
+      "platform": "whatsapp",
+      "spend_cents": 0,
+      "impressions": 1,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-28",
+      "product": "Hum",
+      "platform": "facebook",
+      "spend_cents": 3343,
+      "impressions": 472,
+      "link_clicks": 26,
+      "app_installs": 0,
+      "leads": 7
+    },
+    {
+      "date": "2026-11-28",
+      "product": "Hum",
+      "platform": "instagram",
+      "spend_cents": 1633,
+      "impressions": 279,
+      "link_clicks": 18,
+      "app_installs": 0,
+      "leads": 6
+    },
+    {
+      "date": "2026-11-28",
+      "product": "Hum",
+      "platform": "threads",
+      "spend_cents": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-28",
+      "product": "Stock Pulse",
+      "platform": "facebook",
+      "spend_cents": 2186,
+      "impressions": 462,
+      "link_clicks": 9,
+      "app_installs": 2,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-28",
+      "product": "Stock Pulse",
+      "platform": "instagram",
+      "spend_cents": 2469,
+      "impressions": 445,
+      "link_clicks": 5,
+      "app_installs": 4,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-28",
+      "product": "Stock Pulse",
+      "platform": "unknown",
+      "spend_cents": 38,
+      "impressions": 11,
+      "link_clicks": 1,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-29",
+      "product": "Algopelago",
+      "platform": "facebook",
+      "spend_cents": 90,
+      "impressions": 162,
+      "link_clicks": 17,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-29",
+      "product": "Algopelago",
+      "platform": "instagram",
+      "spend_cents": 2132,
+      "impressions": 3120,
+      "link_clicks": 280,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-29",
+      "product": "Fit Journal",
+      "platform": "facebook",
+      "spend_cents": 2015,
+      "impressions": 545,
+      "link_clicks": 16,
+      "app_installs": 2,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-29",
+      "product": "Fit Journal",
+      "platform": "instagram",
+      "spend_cents": 4791,
+      "impressions": 2004,
+      "link_clicks": 19,
+      "app_installs": 2,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-29",
+      "product": "Fit Journal",
+      "platform": "unknown",
+      "spend_cents": 3,
+      "impressions": 3,
+      "link_clicks": 0,
+      "app_installs": 2,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-29",
+      "product": "Hemily",
+      "platform": "facebook",
+      "spend_cents": 4200,
+      "impressions": 1408,
+      "link_clicks": 37,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-29",
+      "product": "Hemily",
+      "platform": "instagram",
+      "spend_cents": 9835,
+      "impressions": 4206,
+      "link_clicks": 82,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-29",
+      "product": "Hemily",
+      "platform": "threads",
+      "spend_cents": 242,
+      "impressions": 113,
+      "link_clicks": 3,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-29",
+      "product": "Hemily",
+      "platform": "unknown",
+      "spend_cents": 8,
+      "impressions": 11,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-29",
+      "product": "Hemily",
+      "platform": "whatsapp",
+      "spend_cents": 4,
+      "impressions": 3,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-29",
+      "product": "Hum",
+      "platform": "facebook",
+      "spend_cents": 5732,
+      "impressions": 898,
+      "link_clicks": 44,
+      "app_installs": 0,
+      "leads": 6
+    },
+    {
+      "date": "2026-11-29",
+      "product": "Hum",
+      "platform": "instagram",
+      "spend_cents": 1959,
+      "impressions": 323,
+      "link_clicks": 17,
+      "app_installs": 0,
+      "leads": 4
+    },
+    {
+      "date": "2026-11-29",
+      "product": "Stock Pulse",
+      "platform": "facebook",
+      "spend_cents": 2197,
+      "impressions": 470,
+      "link_clicks": 13,
+      "app_installs": 2,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-29",
+      "product": "Stock Pulse",
+      "platform": "instagram",
+      "spend_cents": 3879,
+      "impressions": 670,
+      "link_clicks": 15,
+      "app_installs": 6,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-29",
+      "product": "Stock Pulse",
+      "platform": "unknown",
+      "spend_cents": 42,
+      "impressions": 6,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-30",
+      "product": "Algopelago",
+      "platform": "facebook",
+      "spend_cents": 5,
+      "impressions": 13,
+      "link_clicks": 1,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-30",
+      "product": "Algopelago",
+      "platform": "instagram",
+      "spend_cents": 428,
+      "impressions": 600,
+      "link_clicks": 66,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-30",
+      "product": "Fit Journal",
+      "platform": "facebook",
+      "spend_cents": 50,
+      "impressions": 17,
+      "link_clicks": 1,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-30",
+      "product": "Fit Journal",
+      "platform": "instagram",
+      "spend_cents": 670,
+      "impressions": 480,
+      "link_clicks": 3,
+      "app_installs": 4,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-30",
+      "product": "Hemily",
+      "platform": "facebook",
+      "spend_cents": 118,
+      "impressions": 49,
+      "link_clicks": 2,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-30",
+      "product": "Hemily",
+      "platform": "instagram",
+      "spend_cents": 337,
+      "impressions": 198,
+      "link_clicks": 2,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-30",
+      "product": "Hemily",
+      "platform": "threads",
+      "spend_cents": 9,
+      "impressions": 3,
+      "link_clicks": 1,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-30",
+      "product": "Hum",
+      "platform": "facebook",
+      "spend_cents": 2,
+      "impressions": 1,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-30",
+      "product": "Stock Pulse",
+      "platform": "facebook",
+      "spend_cents": 124,
+      "impressions": 26,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-30",
+      "product": "Stock Pulse",
+      "platform": "instagram",
+      "spend_cents": 99,
+      "impressions": 24,
+      "link_clicks": 0,
+      "app_installs": 2,
+      "leads": 0
+    },
+    {
+      "date": "2026-11-30",
+      "product": "Stock Pulse",
+      "platform": "unknown",
+      "spend_cents": 3,
+      "impressions": 1,
+      "link_clicks": 0,
+      "app_installs": 0,
+      "leads": 0
+    }
+  ],
+  "source_rows": 422,
+  "install_actions": [
+    "mobile_app_install",
+    "app_install",
+    "omni_app_install"
+  ],
+  "lead_actions": [
+    "lead"
+  ]
+}

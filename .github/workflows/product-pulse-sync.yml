@@ -1,0 +1,51 @@
+name: Sync Product Pulse data
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'product-pulse/**'
+      - '.github/scripts/sync-product-pulse.mjs'
+      - '.github/workflows/product-pulse-sync.yml'
+  schedule:
+    - cron: '37 * * * *'
+  workflow_dispatch:
+    inputs:
+      rebuild_pages:
+        description: 'Request a Pages rebuild even if source data is unchanged'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: product-pulse-data-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Read existing Product Pulse
+        run: node .github/scripts/sync-product-pulse.mjs
+      - name: Publish changed data and request the existing Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          REBUILD_PAGES: ${{ inputs.rebuild_pages || false }}
+        run: |
+          git add product-pulse/data/state.json product-pulse/data/catalog.json
+          changed=false
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh Product Pulse aggregate history'
+            git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:main
+            changed=true
+          fi
+          if [ "$changed" = true ] || [ "$REBUILD_PAGES" = true ]; then
+            gh api --method POST "repos/$GH_REPO/pages/builds" --jq '{status}'
+          fi
