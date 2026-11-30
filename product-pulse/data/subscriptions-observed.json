@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "contract": "posthog_observed_initial_paid_v1",
+  "status": "observed",
+  "source": "PostHog",
+  "project_id": 706459,
+  "source_url": "https://us.posthog.com/project/706459",
+  "period_start": "2026-11-01",
+  "as_of": "2026-11-29",
+  "fetched_at": "2026-11-30T15:45:25.500Z",
+  "timezone": "UTC",
+  "unit": "first_paid_posthog_identity_per_app",
+  "deduplication": "person_id within each app and fixed query window",
+  "filters": {
+    "filterTestAccounts": true,
+    "build": "release",
+    "android_distribution": "play_store",
+    "android_emulator": false,
+    "android_sideloaded": false,
+    "ios_testflight": false
+  },
+  "coverage": {
+    "hemily": {
+      "status": "unavailable",
+      "reason": "Событие подтверждённой транзакции подписки в текущем каталоге не найдено."
+    },
+    "fit_journal": {
+      "status": "observed"
+    },
+    "stock_pulse": {
+      "status": "observed"
+    }
+  },
+  "limitations": [
+    "Неполная история: только события, полученные в указанном окне при согласии на аналитику.",
+    "iOS: release и не TestFlight; канал распространения в событиях unknown.",
+    "Группировка по идентичности PostHog внутри приложения; межустройственные дубли и возвраты не сверены.",
+    "Первую оплату после trial нельзя надёжно отделить от обычного renewal: она не добавлена к первым оплатам.",
+    "Время — получение события приложением, а не подтверждённая дата списания."
+  ],
+  "rows": [
+    {
+      "app": "stock_pulse",
+      "platform": "android",
+      "date": "2026-11-12",
+      "measure": "first_paid_identity",
+      "value": 1
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "ios",
+      "date": "2026-11-12",
+      "measure": "trial_observation",
+      "value": 1
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "android",
+      "date": "2026-11-13",
+      "measure": "first_paid_identity",
+      "value": 1
+    },
+    {
+      "app": "fit_journal",
+      "platform": "ios",
+      "date": "2026-11-14",
+      "measure": "paid_renewal_observation",
+      "value": 1
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "android",
+      "date": "2026-11-14",
+      "measure": "paid_renewal_observation",
+      "value": 1
+    },
+    {
+      "app": "fit_journal",
+      "platform": "ios",
+      "date": "2026-11-15",
+      "measure": "first_paid_identity",
+      "value": 1
+    },
+    {
+      "app": "fit_journal",
+      "platform": "ios",
+      "date": "2026-11-15",
+      "measure": "paid_renewal_observation",
+      "value": 1
+    },
+    {
+      "app": "fit_journal",
+      "platform": "android",
+      "date": "2026-11-16",
+      "measure": "first_paid_identity",
+      "value": 1
+    },
+    {
+      "app": "fit_journal",
+      "platform": "ios",
+      "date": "2026-11-16",
+      "measure": "first_paid_identity",
+      "value": 2
+    },
+    {
+      "app": "fit_journal",
+      "platform": "ios",
+      "date": "2026-11-16",
+      "measure": "paid_renewal_observation",
+      "value": 1
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "android",
+      "date": "2026-11-16",
+      "measure": "paid_renewal_observation",
+      "value": 2
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "ios",
+      "date": "2026-11-16",
+      "measure": "trial_observation",
+      "value": 1
+    },
+    {
+      "app": "fit_journal",
+      "platform": "ios",
+      "date": "2026-11-17",
+      "measure": "first_paid_identity",
+      "value": 2
+    },
+    {
+      "app": "fit_journal",
+      "platform": "ios",
+      "date": "2026-11-17",
+      "measure": "paid_renewal_observation",
+      "value": 2
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "android",
+      "date": "2026-11-17",
+      "measure": "paid_renewal_observation",
+      "value": 1
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "android",
+      "date": "2026-11-17",
+      "measure": "trial_observation",
+      "value": 1
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "ios",
+      "date": "2026-11-17",
+      "measure": "trial_observation",
+      "value": 1
+    },
+    {
+      "app": "fit_journal",
+      "platform": "android",
+      "date": "2026-11-18",
+      "measure": "paid_renewal_observation",
+      "value": 1
+    },
+    {
+      "app": "fit_journal",
+      "platform": "ios",
+      "date": "2026-11-18",
+      "measure": "paid_renewal_observation",
+      "value": 3
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "android",
+      "date": "2026-11-18",
+      "measure": "paid_renewal_observation",
+      "value": 2
+    },
+    {
+      "app": "fit_journal",
+      "platform": "android",
+      "date": "2026-11-19",
+      "measure": "paid_renewal_observation",
+      "value": 1
+    },
+    {
+      "app": "fit_journal",
+      "platform": "ios",
+      "date": "2026-11-19",
+      "measure": "paid_renewal_observation",
+      "value": 1
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "android",
+      "date": "2026-11-19",
+      "measure": "other_observation",
+      "value": 1
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "android",
+      "date": "2026-11-19",
+      "measure": "paid_renewal_observation",
+      "value": 1
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "ios",
+      "date": "2026-11-19",
+      "measure": "paid_renewal_observation",
+      "value": 4
+    },
+    {
+      "app": "fit_journal",
+      "platform": "android",
+      "date": "2026-11-20",
+      "measure": "paid_renewal_observation",
+      "value": 1
+    },
+    {
+      "app": "fit_journal",
+      "platform": "ios",
+      "date": "2026-11-20",
+      "measure": "paid_renewal_observation",
+      "value": 2
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "android",
+      "date": "2026-11-20",
+      "measure": "other_observation",
+      "value": 1
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "android",
+      "date": "2026-11-20",
+      "measure": "paid_renewal_observation",
+      "value": 1
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "ios",
+      "date": "2026-11-20",
+      "measure": "paid_renewal_observation",
+      "value": 2
+    },
+    {
+      "app": "fit_journal",
+      "platform": "ios",
+      "date": "2026-11-22",
+      "measure": "paid_renewal_observation",
+      "value": 4
+    },
+    {
+      "app": "fit_journal",
+      "platform": "ios",
+      "date": "2026-11-23",
+      "measure": "paid_renewal_observation",
+      "value": 2
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "android",
+      "date": "2026-11-23",
+      "measure": "paid_renewal_observation",
+      "value": 1
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "ios",
+      "date": "2026-11-23",
+      "measure": "paid_renewal_observation",
+      "value": 3
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "ios",
+      "date": "2026-11-23",
+      "measure": "trial_observation",
+      "value": 2
+    },
+    {
+      "app": "fit_journal",
+      "platform": "ios",
+      "date": "2026-11-24",
+      "measure": "paid_renewal_observation",
+      "value": 1
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "ios",
+      "date": "2026-11-24",
+      "measure": "paid_renewal_observation",
+      "value": 3
+    },
+    {
+      "app": "fit_journal",
+      "platform": "android",
+      "date": "2026-11-25",
+      "measure": "paid_renewal_observation",
+      "value": 1
+    },
+    {
+      "app": "fit_journal",
+      "platform": "ios",
+      "date": "2026-11-25",
+      "measure": "paid_renewal_observation",
+      "value": 4
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "ios",
+      "date": "2026-11-25",
+      "measure": "paid_renewal_observation",
+      "value": 2
+    },
+    {
+      "app": "fit_journal",
+      "platform": "android",
+      "date": "2026-11-26",
+      "measure": "paid_renewal_observation",
+      "value": 2
+    },
+    {
+      "app": "fit_journal",
+      "platform": "ios",
+      "date": "2026-11-26",
+      "measure": "paid_renewal_observation",
+      "value": 1
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "android",
+      "date": "2026-11-26",
+      "measure": "paid_renewal_observation",
+      "value": 1
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "android",
+      "date": "2026-11-27",
+      "measure": "paid_renewal_observation",
+      "value": 1
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "ios",
+      "date": "2026-11-27",
+      "measure": "paid_renewal_observation",
+      "value": 2
+    },
+    {
+      "app": "fit_journal",
+      "platform": "ios",
+      "date": "2026-11-28",
+      "measure": "first_paid_identity",
+      "value": 1
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "ios",
+      "date": "2026-11-28",
+      "measure": "first_paid_identity",
+      "value": 1
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "android",
+      "date": "2026-11-29",
+      "measure": "first_paid_identity",
+      "value": 1
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "ios",
+      "date": "2026-11-29",
+      "measure": "first_paid_identity",
+      "value": 1
+    },
+    {
+      "app": "stock_pulse",
+      "platform": "ios",
+      "date": "2026-11-29",
+      "measure": "paid_renewal_observation",
+      "value": 2
+    }
+  ],
+  "query": "WITH eligible AS (\n SELECT\n  properties.product_app AS app,\n  properties.app_platform AS platform,\n  toDate(timestamp) AS observed_day,\n  timestamp AS observed_at,\n  person_id AS identity,\n  properties.transaction_kind AS transaction_kind,\n  properties.period_type AS period_type,\n  toFloat(properties.revenue) AS amount,\n  properties.currency AS currency\n FROM events\n WHERE timestamp >= '2026-11-01 00:00:00'\n  AND timestamp < '2026-11-30 00:00:00'\n  AND {filters}\n  AND ((event = 'fit_journal_subscription_transaction' AND properties.product_app = 'fit_journal')\n    OR (event = 'stock_pulse_subscription_transaction' AND properties.product_app = 'stock_pulse'))\n  AND properties.app_build = 'release'\n  AND ((properties.app_platform = 'android' AND properties.app_distribution = 'play_store'\n        AND properties.$is_emulator = false AND properties.$is_sideloaded = false)\n    OR (properties.app_platform = 'ios' AND properties.$is_testflight = false))\n),\nranked AS (\n SELECT *, row_number() OVER (PARTITION BY app, identity ORDER BY observed_at) AS initial_rank\n FROM eligible\n WHERE transaction_kind = 'initial' AND period_type IN ('normal','intro','prepaid')\n  AND amount > 0 AND currency IS NOT NULL AND currency != ''\n)\nSELECT app, platform, observed_day, 'first_paid_identity' AS measure, count() AS value\nFROM ranked\nWHERE initial_rank = 1\nGROUP BY app, platform, observed_day\nUNION ALL\nSELECT app, platform, observed_day,\n multiIf(period_type = 'trial', 'trial_observation',\n         transaction_kind = 'renewal' AND amount > 0, 'paid_renewal_observation',\n         transaction_kind = 'initial' AND (amount IS NULL OR amount <= 0), 'unpriced_initial_observation',\n         'other_observation') AS measure,\n count() AS value\nFROM eligible\nWHERE NOT (transaction_kind = 'initial' AND period_type IN ('normal','intro','prepaid')\n AND amount > 0 AND currency IS NOT NULL AND currency != '')\nGROUP BY app, platform, observed_day, measure\nORDER BY observed_day, app, platform, measure\nLIMIT 500",
+  "query_filters": {
+    "filterTestAccounts": true
+  }
+}
