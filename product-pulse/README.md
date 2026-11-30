@@ -13,3 +13,11 @@ Meta is a separate dated aggregate snapshot, last collected 30 November 2026 at 
 Preserve this directory, the sync script and its workflow when updating the main Nomad House website. Its existing root page, assets and fellowship pages remain separate.
 
 Analytics impact: preserves the existing product event contracts, populations, funnels, historical records and report schedule. Meta acquisition attribution is displayed separately; no blended activation CPA or ROAS is inferred.
+
+## Commercial success criterion
+
+The initial portfolio milestone is 1,000 first paid subscriptions in total across Hemily, Fit Journal and Stock Pulse, without an invented deadline. The first billed period after a free trial counts; recurring renewals remain separate. Counts require a complete provider ledger reconciled per subscription and app, with test payments, refunds and duplicates excluded. This is a lifetime milestone, so weekly SDK success responses and overlapping daily snapshots cannot fill it.
+
+The criterion and optional verified progress live in `data/success-criteria.json`; the hourly product sync deliberately leaves this file and Meta untouched. Current lifetime progress is unverified for all three apps. Missing measurements display as unknown rather than zero. Verified progress newer than the selected product snapshot is not backfilled into that date.
+
+Analytics impact: adds an explicit first-paid-subscription milestone without changing existing product event contracts or reclassifying SDK/RevenueCat observations. Validation covers unknown and measured zero, partial coverage, ledger checks, period/snapshot isolation and aggregate target achievement.

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "portfolio-subscription-purchases-1000",
+  "target": 1000,
+  "scope": "portfolio",
+  "app_ids": [
+    "hemily",
+    "fit_journal",
+    "stock_pulse"
+  ],
+  "unit": "first_paid_subscription",
+  "period": "lifetime",
+  "deadline": null,
+  "definition": "First verified positive subscription payment, including first payment after a trial. Deduplicate per subscription and app; exclude test payments and refunds. Recurring renewals are separate.",
+  "progress": {
+    "status": "unverified",
+    "contract": "first_paid_subscriptions_v1",
+    "period": "lifetime",
+    "as_of": null,
+    "provider_ledger_verified": false,
+    "global_deduplication": false,
+    "refunds_excluded": false,
+    "test_payments_excluded": false,
+    "reason": "A complete globally reconciled provider ledger is not connected; weekly SDK and per-install RevenueCat observations are not a lifetime count.",
+    "apps": {
+      "hemily": {
+        "status": "unverified",
+        "value": null
+      },
+      "fit_journal": {
+        "status": "unverified",
+        "value": null
+      },
+      "stock_pulse": {
+        "status": "unverified",
+        "value": null
+      }
+    }
+  }
+}
