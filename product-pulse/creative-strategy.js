@@ -1,0 +1,93 @@
+// Recommendations are recalculated from the current filters; creative briefs are editorial hypotheses.
+const creativeReferenceAds={'Fit Journal':'6932265092279','Stock Pulse':'6932265316479','Hum':'6932283872479','Algopelago':'6932875157879'};
+const creativeReferenceNames={'Fit Journal':'Fit Video02 · Log every set','Stock Pulse':'Stock Video06 · The alert','Hum':'Hum01 · Meet Hum · Waitlist','Algopelago':'Algo03 · Heaviest parcel · Instagram','Hemily':'брендовый макет с персонажами'};
+const creativePlaybook={
+ 'Fit Journal':{
+  action:'Продолжить ограниченный тест лидера рядом со светлым интерфейсным макетом. Не переносить весь бюджет на видео до сопоставимого повторного теста.',
+  style:'Приоритет — понятная проблема памяти о прошлой тренировке: человек в зале и читаемый экран дневника. Для статики — светлый фон, крупные веса/повторы, один фиолетовый акцент.',
+  avoid:'Новые общие фото зала без демонстрации дневника пока не ставить в приоритет. На карточках с малым числом показов не делать вывод о провале.',
+  briefs:[
+   {title:'F1 · Человек и последняя тренировка',format:'Видео 9:16',hook:'What did you lift last time?',composition:'Первый кадр — человек у штанги и короткий вопрос. Далее — крупная карточка последней тренировки и запись следующего подхода.',style:'Естественный свет зала, крупный текст, реальный интерфейс. Одна операция на экран; без обещаний прироста силы.',cta:'Log your next set',hypothesis:'Сохранить узнаваемый вопрос и проверить, помогает ли показ дневника после первого кадра.'},
+   {title:'F2 · Одна карточка вместо таблицы',format:'Статика 4:5',hook:'Pick up where you left off.',composition:'Светлый фон, один пример упражнения с весом и повторами, компактная карточка последней сессии и одна кнопка.',style:'Белый/светло-серый фон, чёрный заголовок, фиолетовый акцент. Пример тренировки пометить как иллюстрацию.',cta:'Open your training log',hypothesis:'Проверить, понятнее ли польза дневника при одном крупном примере, чем при длинном списке упражнений.'}
+  ]
+ },
+ 'Stock Pulse':{
+  action:'Продолжить ограниченный тест видео с экраном сигналов. Макет Full record оставить контролем: у вариантов мало равномерных совместных показов.',
+  style:'Приоритет — реальный экран приложения, одна крупная карточка сигнала и короткое объяснение. Тёмный фон и акценты текущего интерфейса; для контрольной статики — история сигналов.',
+  avoid:'Не выбирать следующий дизайн по самой большой цифре роста в кадре. Изображение не подтверждает доход пользователя; крупный экран должен объяснять продукт.',
+  briefs:[
+   {title:'S1 · Один сигнал крупно',format:'Видео 9:16',hook:'A signal. With the context.',composition:'Первый кадр — один крупный экран сигнала. Следом — причина движения и переход к истории; один короткий заголовок вместо нескольких абзацев.',style:'Тёмный фон, оранжевый акцент из показанного интерфейса, крупные элементы. Не добавлять новые цифры доходности.',cta:'Explore the signal',hypothesis:'Проверить читаемость одной карточки против мелкого списка из нескольких сигналов.'},
+   {title:'S2 · Полная история',format:'Статика 4:5',hook:'See the full signal history.',composition:'Одна крупная карточка истории с понятными датами и коротким пояснением; небольшая область реального интерфейса вместо декоративного графика.',style:'Светлый фон и контрастная тёмная карточка, один акцент. Сохранить пояснение, что движение цены не является результатом сделки.',cta:'Explore Stock Pulse',hypothesis:'Сравнить обещание прозрачной истории с обещанием уведомления в одной аудитории.'}
+  ]
+ },
+ 'Hemily':{
+  action:'Лидера по установкам сейчас не назначать. Сначала проверить измерение установок Meta и переход после клика; дизайн тестировать небольшими сопоставимыми вариантами.',
+  style:'Сохранить узнаваемого персонажа, но показать один понятный разговор и видимый ответ. Логотип и общее обещание помощника заменить конкретным сценарием в первом экране.',
+  avoid:'Не масштабировать по дешёвым кликам без результата дальше по воронке. Не сравнивать US с GB+CA как тест дизайна; часть объявлений использует одну и ту же картинку.',
+  briefs:[
+   {title:'H1 · Сценарий вместо общего обещания',format:'Статика 4:5',hook:'A little help with your evening.',composition:'Один персонаж, короткая реплика Help me plan this evening и реальный вид ответа в интерфейсе. Один сюжет и одна кнопка.',style:'Светлый фон, фирменный персонаж, крупный короткий заголовок. Демонстрировать разговор, а не обещать неподтверждённое сохранение задач или общие семейные списки.',cta:'Try Hemily',hypothesis:'Проверить, понятнее ли конкретная польза разговора, чем брендовый макет с одним логотипом.'},
+   {title:'H2 · Голосовой первый шаг',format:'Вертикальный макет 9:16',hook:'Say it. Keep going.',composition:'Большая реплика пользователя, элемент голосового ввода и короткий видимый ответ. Персонаж — вторичный акцент.',style:'Много свободного места, один цветовой фон и минимум текста. Использовать только подтверждённый текущей сборкой голосовой сценарий.',cta:'Start a conversation',hypothesis:'Сравнить объяснение первого действия с общей фразой о семейном AI-помощнике.'}
+  ]
+ },
+ 'Hum':{
+  action:'Продолжить продвигать лидирующий макет в кампании Waitlist с целью Lead. Сравнивать новые варианты в той же группе; старые кампании Reserve/Checkout не считать контролем по лидам.',
+  style:'Предметное фото устройства в руке, светлый фон, крупная антиква и явное обещание AI-агента одним нажатием. Бренд, устройство и действие должны читаться сразу.',
+  avoid:'Малую выборку Less phone не объявлять проигравшей. Не смешивать лист ожидания с покупками или бронированием.',
+  briefs:[
+   {title:'HU1 · Одно нажатие',format:'Статика 4:5',hook:'Your AI agent, one press away.',composition:'Крупный предметный кадр устройства в руке, один персонаж на экране, одна строка обещания и кнопка листа ожидания.',style:'Молочный фон, чёрная антиква, естественная кожа/материал устройства и синий персонаж как акцент.',cta:'Join the free waitlist',hypothesis:'Сохранить явную связь устройства с AI-агентом; менять только кадр руки или формулировку действия.'},
+   {title:'HU2 · Команда и следующий шаг',format:'Вертикальный макет 9:16',hook:'Say it once. Get on with your day.',composition:'Устройство крупно и одна короткая голосовая команда рядом; нижняя часть — один конкретный пример помощи и кнопка ожидания.',style:'Та же предметная съёмка и типографика. Без лишних персонажей, мелких подписей и обещаний функций, которых нет в текущем продукте.',cta:'Join the free waitlist',hypothesis:'Сравнить конкретный сценарий с lifestyle-хуком Less phone. More done в одной Lead-кампании.'}
+  ]
+ },
+ 'Algopelago':{
+  action:'Продолжить тест сюжета Heaviest parcel в Instagram. Find a book fast дать сопоставимую выборку в той же группе; дешёвые единичные клики Facebook пока не считать победой.',
+  style:'Уютная 3D-диорама, знакомые предметы, крупный вопрос и один визуально понятный алгоритм. Сначала задача, затем действие; минимум текста в первом кадре.',
+  avoid:'Результат здесь — клик по ссылке, а не установка или платная подписка. Кампания очень молодая; не переносить бюджет только по одному дню.',
+  briefs:[
+   {title:'A1 · Найти самую тяжёлую посылку',format:'Видео 9:16',hook:'Which parcel is the heaviest?',composition:'Сохранить диораму с пятью шкафчиками, персонажем и тележкой. Крупный вопрос сверху; показать один шаг поиска вместо длинного объяснения внизу.',style:'Мягкий 3D, тёплый песочный фон, синие предметы и округлая крупная типографика. Не менять визуальную систему одновременно с хуком.',cta:'Explore the idea',hypothesis:'Проверить короткое объяснение задачи против нынешнего повторения вопроса сверху и снизу.'},
+   {title:'A2 · Найти книгу',format:'Видео 9:16',hook:'How would you find book 38?',composition:'Та же диорама библиотеки и персонаж. Крупный номер книги и одно заметное действие поиска; лишние полки и длинные подписи убрать из первого кадра.',style:'Та же 3D-сцена, тёплое дерево и спокойные зелёные акценты. Задача должна читаться без звука.',cta:'Try the next puzzle',hypothesis:'Проверить библиотечный сюжет на сравнимом числе показов, прежде чем выбирать между ним и посылками.'}
+  ]
+ }
+};
+function creativeQualified(a){return a.stats.spend_cents>0&&!!a.result.result&&a.stats.impressions>=1000&&a.stats[a.result.result]>=10&&a.cost!==null}
+function creativeGroupKey(a){return [a.product,a.campaign_id,a.adset_id].join('|')}
+function creativeCommonDays(a,b){
+ const bDates=new Set(b.rows.map(r=>r.date)),dates=[...new Set(a.rows.map(r=>r.date))].filter(d=>bDates.has(d)).sort();
+ const selected=new Set(dates),left=creativeSum(a.rows.filter(r=>selected.has(r.date))),right=creativeSum(b.rows.filter(r=>selected.has(r.date)));
+ const key=a.result.result,comparable=dates.length>0&&left.impressions>=1000&&right.impressions>=1000&&key&&left[key]>=10&&right[key]>=10;
+ return {dates,left,right,leftCost:creativeCost(left,key),rightCost:creativeCost(right,key),comparable:!!comparable};
+}
+function creativeStrategyModel(product,all){
+ const ads=all.filter(a=>a.product===product),groups=new Map();
+ for(const a of ads.filter(creativeQualified)){const key=creativeGroupKey(a);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(a)}
+ const champions=[...groups.values()].map(group=>{group.sort((a,b)=>a.cost-b.cost||b.stats[a.result.result]-a.stats[a.result.result]||a.ad_id.localeCompare(b.ad_id));return {leader:group[0],volume:group.reduce((s,a)=>s+a.stats[a.result.result],0)}}).sort((a,b)=>b.volume-a.volume||b.leader.stats.impressions-a.leader.stats.impressions);
+ const leader=champions[0]?.leader||null;
+ const peers=leader?ads.filter(a=>a.ad_id!==leader.ad_id&&creativeGroupKey(a)===creativeGroupKey(leader)&&a.result.result&&a.stats[a.result.result]>0).sort((a,b)=>Number(creativeQualified(b))-Number(creativeQualified(a))||(creativeQualified(a)&&creativeQualified(b)?a.cost-b.cost:b.stats.impressions-a.stats.impressions)):[];
+ const control=peers[0]||null,comparison=leader&&control?creativeCommonDays(leader,control):null,result=creativeResult(product),total=creativeSum(ads.map(a=>a.stats)),blocked=!!result.result&&total[result.result]===0;
+ return {product,ads,leader,control,comparison,champions,blocked,context:leader||[...ads].sort((a,b)=>b.stats.spend_cents-a.stats.spend_cents)[0]||null,total,result,playbook:creativePlaybook[product]||null};
+}
+function creativeLeaderRole(a,all){const model=creativeStrategyModel(a.product,all);if(model.leader?.ad_id===a.ad_id)return {kind:'leader',label:'Лидер по цене Meta · тест'};if(model.control?.ad_id===a.ad_id)return {kind:'control',label:creativeQualified(a)?'Контрольный вариант':'Сравнить после набора данных'};return null}
+function creativeRecommendedOrder(a,b,all){
+ if(a.product!==b.product)return creativeOrder.indexOf(a.product)-creativeOrder.indexOf(b.product);
+ const model=creativeStrategyModel(a.product,all),rank=x=>x.ad_id===model.leader?.ad_id?0:x.ad_id===model.control?.ad_id?1:2;
+ return rank(a)-rank(b)||b.stats.spend_cents-a.stats.spend_cents;
+}
+function creativeRecommendationIndex(all){
+ const products=creativeOrder.filter(p=>all.some(a=>a.product===p));if(!products.length)return '';
+ return '<section class="panel creative-recommendation-index"><h2>Что продвигать и рисовать дальше</h2><p>Предварительные лидеры по целям Meta в текущем фильтре. Рекомендации не меняют рекламу и не подтверждают стоимость платящего подписчика.</p><div class="creative-decision-grid">'+products.map(product=>{const model=creativeStrategyModel(product,all),a=model.leader;return '<button type="button" data-creative-product-jump="'+esc(product)+'"><b>'+esc(product)+'</b><span class="creative-index-state '+(model.blocked?'blocked':a?'ready':'pending')+'">'+(model.blocked?'Сначала измерение':a?'Продолжить ограниченный тест':'Пока нет лидера')+'</span><span>'+esc(a?a.name:model.blocked?'Нет результата Meta по цели':'Недостаточно данных в этом фильтре')+'</span>'+(a?'<strong>'+metaMoney(a.cost)+' · '+esc(a.result.cost||'за результат')+' Meta</strong>':'')+'</button>'}).join('')+'</div><p class="sub">По умолчанию Facebook + Instagram. Лидеры выбираются внутри кампании и группы; разные аудитории не объединяются в общий рейтинг по цене.</p></section>';
+}
+function creativeStrategyStats(a){return '<dl class="creative-leader-stats"><div><dt>Расходы</dt><dd>'+metaMoney(a.stats.spend_cents)+'</dd></div><div><dt>'+esc(a.result.result==='app_installs'?'Установочные действия Meta':a.result.label)+'</dt><dd>'+metaCount(a.stats[a.result.result]||0)+'</dd></div><div><dt>'+esc(a.result.cost||'Цена результата')+' Meta</dt><dd>'+metaMoney(a.cost)+'</dd></div><div><dt>Показы</dt><dd>'+metaCount(a.stats.impressions)+'</dd></div></dl>'}
+function creativeComparisonTable(model){
+ const {leader:a,control:b,comparison:c}=model;if(!a||!b||!c)return '<p class="creative-strategy-note">Нет второго варианта с результатом в той же группе. Новый контроль тестировать с той же целью и аудиторией.</p>';
+ const row=(ad,s,cost)=>'<tr><th scope="row">'+esc(ad.name)+'</th><td data-label="Показы">'+metaCount(s.impressions)+'</td><td data-label="Результат Meta">'+metaCount(s[ad.result.result])+'</td><td data-label="Цена результата">'+metaMoney(cost)+'</td></tr>';
+ return '<details class="creative-overlap"><summary>Проверить на общих днях данных Meta</summary><p>'+(c.dates.length?esc(metaDate(c.dates[0])+' — '+metaDate(c.dates.at(-1)))+' · общих дней: '+c.dates.length:'Общих дней нет')+'</p><p class="creative-strategy-note">'+(c.comparable?'Порог предварительного сравнения достигнут, но это не рандомизированный A/B-тест.':'Сопоставимой выборки пока нет: разный объём показов и/или мало результатов. Это не доказанный победитель.')+'</p><div class="creative-comparison-scroll"><table><thead><tr><th>Объявление</th><th>Показы</th><th>Результат Meta</th><th>Цена результата</th></tr></thead><tbody>'+row(a,c.left,c.leftCost)+row(b,c.right,c.rightCost)+'</tbody></table></div><p class="sub">Сохранены все строки отчёта на общих датах, включая результаты при нулевых показах. Атрибуция может дополняться позже.</p></details>';
+}
+function creativeBriefCard(brief){return '<article class="creative-design-brief"><div class="creative-brief-heading"><h4>'+esc(brief.title)+'</h4><span>'+esc(brief.format)+'</span></div><p class="creative-hook">'+esc(brief.hook)+'</p><dl><div><dt>Композиция</dt><dd>'+esc(brief.composition)+'</dd></div><div><dt>Стиль</dt><dd>'+esc(brief.style)+'</dd></div><div><dt>CTA</dt><dd>'+esc(brief.cta)+'</dd></div><div><dt>Что проверяем</dt><dd>'+esc(brief.hypothesis)+'</dd></div></dl></article>'}
+function creativeStrategySection(product,all){
+ const model=creativeStrategyModel(product,all),a=model.context,plan=model.playbook;if(!a||!plan)return '';
+ const isLeader=!!model.leader,title=isLeader?'Предварительный лидер по цене Meta':model.blocked?'Лидера по результату пока нет':'Нужна дополнительная выборка',action=isLeader?(a.ad_id===creativeReferenceAds[product]?plan.action:'Продолжить ограниченный тест показанного варианта в выбранной группе и периоде. Сравнить с контролем при одинаковой цели и сопоставимых показах; весь бюджет пока не переносить.'):model.blocked?'Сначала проверить измерение целевого результата. Клики и внешний вид картинки пока не дают основания масштабировать по установкам или подпискам.':'Оставить новые макеты в небольшом сопоставимом тесте. В текущем фильтре ни один вариант не набрал 1000 показов и 10 результатов Meta.';
+ return '<section class="creative-strategy '+(isLeader?'has-leader':'needs-data')+'" id="creative-strategy-'+esc(product.replace(/ /g,'-'))+'"><div class="creative-strategy-top"><span class="creative-strategy-tag">'+title+'</span><span>Наблюдение, не доказанный эффект дизайна</span></div><div class="creative-featured"><div>'+creativePicture(a)+'</div><div><div class="eyebrow">'+(isLeader?'ПРОДОЛЖАТЬ ТЕСТ':'КОНТЕКСТ ДЛЯ НОВОГО ТЕСТА')+'</div><h3>'+esc(a.name)+'</h3>'+creativeStrategyStats(a)+'<p><b>Что делать:</b> '+esc(action)+'</p><p><b>В каком стиле:</b> '+esc(plan.style)+'</p><p class="creative-strategy-note">'+esc(plan.avoid)+'</p><p class="creative-strategy-scope">'+esc(a.campaign)+'<br>'+esc(a.adset)+'</p><button type="button" data-creative-ad-jump="'+esc(a.ad_id)+'" data-creative-product="'+esc(product)+'">Посмотреть исходную карточку</button></div></div>'+(model.control?'<div class="creative-control-summary"><b>С чем сравнивать: '+esc(model.control.name)+'</b><span>'+metaMoney(model.control.cost)+' за результат Meta · '+metaCount(model.control.stats.impressions)+' показов · '+metaCount(model.control.stats[model.control.result.result])+' результатов</span><p>'+(creativeQualified(model.control)?'Сохранить этот вариант контролем.':'У варианта пока мало показов/результатов — дособрать выборку, а не объявлять проигравшим.')+' Периоды и распределение показов различаются; проверьте общие даты ниже.</p></div>':'')+(model.champions.length>1?'<p class="creative-strategy-note">Есть лидеры и в других группах. Здесь показана группа с большим числом квалифицированных результатов; аудитории не ранжируются по общей цене.</p>':'')+creativeComparisonTable(model)+'<div class="creative-next-heading"><h3>Нарисовать следующими</h3><p>Конкретные гипотезы: один меняемый элемент за тест. Макеты ещё не запускались.</p><p>Основа брифа: '+esc(creativeReferenceNames[product]||product)+' и просмотренные картинки на 30 ноября 2026. Это отдельные гипотезы дизайна; они не переоцениваются автоматически при смене фильтра.</p></div><div class="creative-brief-grid">'+plan.briefs.map(creativeBriefCard).join('')+'</div></section>';
+}
+function wireCreativeStrategy(){
+ document.querySelectorAll('[data-creative-product-jump]').forEach(b=>b.onclick=()=>{document.getElementById('creative-strategy-'+b.dataset.creativeProductJump.replace(/ /g,'-'))?.scrollIntoView({behavior:'smooth',block:'start'})});
+ document.querySelectorAll('[data-creative-ad-jump]').forEach(b=>b.onclick=()=>{creativeExpanded.add(b.dataset.creativeProduct);render();document.getElementById('creative-'+b.dataset.creativeAdJump)?.scrollIntoView({behavior:'smooth',block:'start'})});
+}
