@@ -21,3 +21,13 @@ The initial portfolio milestone is 1,000 first paid subscriptions in total acros
 The criterion and optional verified progress live in `data/success-criteria.json`; the hourly product sync deliberately leaves this file and Meta untouched. Current lifetime progress is unverified for all three apps. Missing measurements display as unknown rather than zero. Verified progress newer than the selected product snapshot is not backfilled into that date.
 
 Analytics impact: adds an explicit first-paid-subscription milestone without changing existing product event contracts or reclassifying SDK/RevenueCat observations. Validation covers unknown and measured zero, partial coverage, ledger checks, period/snapshot isolation and aggregate target achievement.
+
+## Creative gallery
+
+The `Креативы` tab (`#creatives`) contains 55 real Meta ads with their current images and the selected-period ad-level results. Video cards show a poster frame, not an analysis of the full video. Multiple images inside an ad share the ad's metrics; results are not attributed to each individual image. Current images cannot establish which visual was delivered historically if an ad was edited.
+
+Images are copied as local public assets under `creatives/`; expiring CDN URLs and the local Meta token are excluded. `data/creatives.json` contains public ad metadata, daily aggregate results and reviewed design observations. Unknown/zero results keep price per result undefined. Reach and frequency are not summed. Results use the same team-defined Meta action formula as the main Meta tab.
+
+Filters isolate products, date windows, campaigns, adsets and platforms. The last three full account days can be excluded for delayed attribution. Candidate labels are a preliminary comparison within one product/campaign/adset, not A/B proof or a recommendation to change budgets automatically. Paid subscription attribution is not yet connected.
+
+The hourly product-history workflow leaves creative and Meta files untouched. Refresh these via the private local Meta export workflow; never place the Meta token in this public repository. Validation checks all 55 image paths, totals against the Meta summary, variant non-duplication, date/platform/adset isolation, unknown cost, candidate boundaries, rendered gallery markup and escaping.
