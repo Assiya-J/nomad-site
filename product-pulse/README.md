@@ -2,6 +2,18 @@
 
 Published dashboard: https://assiya-j.github.io/nomad-site/product-pulse/
 
+## Main summary and layout
+
+The default route is now `#overview`. Its responsive layout follows the supplied reference: large sans-serif headings, serif introductory text, horizontal app filters, a two-column product-card layout, and five mobile navigation items. The More menu retains access to UI tests and data quality. Existing historical graphs, funnels, goal controls and the full creative gallery remain available.
+
+`pulse-home.js`, `pulse-layout.css` and `data/home-summary.json` provide the separately dated main report. The current product day is 1 December 2026 UTC; Meta is 30 November in America/Los_Angeles. The summary is a published extraction, not a live browser query. Refresh reloads the published JSON. The existing daily collector, hourly mirror, history and saved success criterion are unchanged; they do not rewrite this new reviewed summary file.
+
+Primary activity counts text/voice request accounts in Hemily, set-logging identities in Fit, and signal-detail-loading identities in Stock. App opens remain a separate measure. No cross-app unique audience is inferred. Hemily retention follows the saved conversation-to-conversation definition, mature calendar-day cohorts only. Fit/Stock retention reuses the existing first-use-to-same-use calendar definition, limited to Google Play release and first-use cohorts from 23 October through 1 December. These populations are shown explicitly and are not substituted into older snapshots. Empty mature cohorts remain unknown; measured zero remains zero. Definitions are working/proposed, not declared human-approved.
+
+The 1,000-subscription card shows 16 observed first-paid identities (Fit 7, Stock 9, Hemily unknown), separately from any verified lifetime ledger. A complete verified ledger takes priority when available. Trials, renewals and SDK success responses are not added again; trial conversions, refunds and cross-device duplicates remain unresolved.
+
+Analytics impact: changes presentation and adds a dated summary of existing events; no new telemetry, event renaming, consent/identity changes or historical metric replacement. Validation covers app-filter scope, event-based counts, retention denominators, null versus zero, Meta day and undefined cost, payment-proof precedence, all existing navigation routes, and preservation of source history and schedules. Browser visual QA is unavailable in this environment; local HTTP and JavaScript behavior checks are available.
+
 This directory contains the public built dashboard and aggregate data only. It contains no Meta token or raw ad exports.
 
 Product history, goals and the daily 09:00 Asia/Almaty schedule remain in the existing Product Pulse at https://nomad-product-pulse.xp6xvdgrvd.chatgpt.site. The `Sync Product Pulse data` workflow copies public aggregates hourly at minute 37 UTC and retains historical records already mirrored here. GitHub may delay scheduled runs. It can also run manually. Read failures do not clear the last working files.

@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "as_of": "2026-12-01",
+  "timezone": "UTC",
+  "definition_status": "working",
+  "windows": {
+    "dau": "1 декабря",
+    "wau": "25 ноября — 1 декабря",
+    "mau": "2 ноября — 1 декабря"
+  },
+  "apps": [
+    {
+      "id": "hemily",
+      "name": "Hemily",
+      "mark": "H",
+      "color": "#8b80f8",
+      "action": "Отправили текстовый или голосовой запрос",
+      "identity": "аккаунтов",
+      "scope": "Production · без TestFlight и внутренних тестов",
+      "active": {
+        "dau": 10,
+        "wau": 36,
+        "mau": 36
+      },
+      "opened": {
+        "dau": 14,
+        "wau": 45,
+        "mau": 45
+      },
+      "daily": [
+        {
+          "date": "2026-11-28",
+          "value": 1
+        },
+        {
+          "date": "2026-11-29",
+          "value": 15
+        },
+        {
+          "date": "2026-11-30",
+          "value": 13
+        },
+        {
+          "date": "2026-12-01",
+          "value": 10
+        }
+      ],
+      "outcome": "10 аккаунтов получили завершённый ответ; зарегистрировано 66 завершений ответа.",
+      "retention": {
+        "scope": "Аккаунты Hemily · production",
+        "anchor": "Первый завершённый разговор → повторный завершённый разговор ровно через N календарных дней UTC.",
+        "cohort_window": "Последние 90 дней; только зрелые когорты.",
+        "d1": {
+          "value": 7.4,
+          "returned": 2,
+          "eligible": 27
+        },
+        "d7": {
+          "value": null,
+          "returned": 0,
+          "eligible": 0
+        },
+        "d30": {
+          "value": null,
+          "returned": 0,
+          "eligible": 0
+        }
+      },
+      "source_url": "https://us.posthog.com/project/706459/data-catalog/metrics/hemily_request_accounts_v1_production",
+      "retention_url": "https://us.posthog.com/project/706459/data-catalog/metrics/hemily_calendar_retention_v1_production"
+    },
+    {
+      "id": "fit_journal",
+      "name": "Fit Journal",
+      "mark": "F",
+      "color": "#aaa0e8",
+      "action": "Записали хотя бы один подход",
+      "identity": "идентичностей PostHog",
+      "scope": "Google Play release + iOS release без TestFlight; канал iOS неизвестен. Внутренние тесты исключены.",
+      "active": {
+        "dau": 24,
+        "wau": 94,
+        "mau": 127
+      },
+      "opened": {
+        "dau": 83,
+        "wau": 310,
+        "mau": 534
+      },
+      "daily": [
+        {
+          "date": "2026-11-30",
+          "value": 32
+        },
+        {
+          "date": "2026-12-01",
+          "value": 24
+        }
+      ],
+      "outcome": "24 пользователя записывали подходы; всего сохранено 584 подхода.",
+      "retention": {
+        "scope": "Только Google Play release · без эмуляторов, sideload и внутренних тестов",
+        "anchor": "Первый записанный подход → запись подхода ровно через N календарных дней UTC.",
+        "cohort_window": "Первое действие: 23 октября — 1 декабря. Для каждого горизонта включены только зрелые когорты.",
+        "d1": {
+          "value": 19.0476190476,
+          "returned": 4,
+          "eligible": 21
+        },
+        "d7": {
+          "value": 21.0526315789,
+          "returned": 4,
+          "eligible": 19
+        },
+        "d30": {
+          "value": null,
+          "returned": 0,
+          "eligible": 0
+        }
+      },
+      "source_url": "https://us.posthog.com/project/706459"
+    },
+    {
+      "id": "stock_pulse",
+      "name": "Stock Pulse",
+      "mark": "S",
+      "color": "#d7e494",
+      "action": "Открыли и загрузили детали сигнала",
+      "identity": "идентичностей PostHog",
+      "scope": "Google Play release + iOS release без TestFlight; канал iOS неизвестен. Внутренние тесты исключены.",
+      "active": {
+        "dau": 35,
+        "wau": 74,
+        "mau": 154
+      },
+      "opened": {
+        "dau": 118,
+        "wau": 272,
+        "mau": 457
+      },
+      "daily": [
+        {
+          "date": "2026-11-30",
+          "value": 29
+        },
+        {
+          "date": "2026-12-01",
+          "value": 35
+        }
+      ],
+      "outcome": "35 пользователей смотрели сигналы; выполнено 265 загрузок деталей.",
+      "retention": {
+        "scope": "Только Google Play release · без эмуляторов, sideload и внутренних тестов",
+        "anchor": "Первая загрузка деталей сигнала → загрузка деталей ровно через N календарных дней UTC.",
+        "cohort_window": "Первое действие: 23 октября — 1 декабря. Для каждого горизонта включены только зрелые когорты.",
+        "d1": {
+          "value": 8.1632653061,
+          "returned": 4,
+          "eligible": 49
+        },
+        "d7": {
+          "value": 12.5,
+          "returned": 5,
+          "eligible": 40
+        },
+        "d30": {
+          "value": null,
+          "returned": 0,
+          "eligible": 0
+        }
+      },
+      "source_url": "https://us.posthog.com/project/706459"
+    }
+  ],
+  "subscriptions": {
+    "target": 1000,
+    "as_of": "2026-12-01",
+    "since": "2026-11-01",
+    "status": "observed",
+    "apps": {
+      "hemily": null,
+      "fit_journal": 7,
+      "stock_pulse": 9
+    },
+    "definition": "Первые положительные initial-платежи без trial, одна идентичность PostHog на приложение. Продления не прибавлены; первая оплата после trial не выделена. Возвраты и межустройственные дубли не сверены."
+  },
+  "meta": {
+    "date": "2026-11-30",
+    "timezone": "America/Los_Angeles",
+    "fetched_at": "2026-12-02T04:10:58.555996+00:00",
+    "currency": "USD",
+    "apps": {
+      "hemily": {
+        "spend_cents": 6971,
+        "impressions": 2943,
+        "link_clicks": 54,
+        "install_actions": 0
+      },
+      "fit_journal": {
+        "spend_cents": 6239,
+        "impressions": 3574,
+        "link_clicks": 25,
+        "install_actions": 18
+      },
+      "stock_pulse": {
+        "spend_cents": 4094,
+        "impressions": 900,
+        "link_clicks": 14,
+        "install_actions": 6
+      }
+    }
+  },
+  "generated_at": "2026-12-02T04:39:46.639869+00:00"
+}
