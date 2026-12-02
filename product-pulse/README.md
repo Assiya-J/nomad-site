@@ -4,7 +4,7 @@ Published dashboard: https://assiya-j.github.io/nomad-site/product-pulse/
 
 ## Main summary and layout
 
-The default route is now `#overview`. Its responsive layout follows the supplied reference: large sans-serif headings, serif introductory text, horizontal app filters, a two-column product-card layout, and five mobile navigation items. The More menu retains access to UI tests and data quality. Existing historical graphs, funnels, goal controls and the full creative gallery remain available.
+The default route is now `#overview`. Its simplified layout uses a compact heading, app filters and quiet tables for activity, retention and Meta, plus a small shared subscription count. Large covers, display typography and decorative mini-charts were removed at the user’s request. Five mobile navigation items remain. The More menu retains access to UI tests and data quality. Existing historical graphs, funnels, goal controls and the full creative gallery remain available.
 
 `pulse-home.js`, `pulse-layout.css` and `data/home-summary.json` provide the separately dated main report. The current product day is 1 December 2026 UTC; Meta is 30 November in America/Los_Angeles. The summary is a published extraction, not a live browser query. Refresh reloads the published JSON. The existing daily collector, hourly mirror, history and saved success criterion are unchanged; they do not rewrite this new reviewed summary file.
 
@@ -12,7 +12,7 @@ Primary activity counts text/voice request accounts in Hemily, set-logging ident
 
 The 1,000-subscription card shows 16 observed first-paid identities (Fit 7, Stock 9, Hemily unknown), separately from any verified lifetime ledger. A complete verified ledger takes priority when available. Trials, renewals and SDK success responses are not added again; trial conversions, refunds and cross-device duplicates remain unresolved.
 
-Analytics impact: changes presentation and adds a dated summary of existing events; no new telemetry, event renaming, consent/identity changes or historical metric replacement. Validation covers app-filter scope, event-based counts, retention denominators, null versus zero, Meta day and undefined cost, payment-proof precedence, all existing navigation routes, and preservation of source history and schedules. Browser visual QA is unavailable in this environment; local HTTP and JavaScript behavior checks are available.
+Analytics impact: simplifies presentation of the existing dated summary; no new telemetry, event renaming, consent/identity changes or historical metric replacement. Validation covers app-filter scope, event-based counts, retention denominators, null versus zero, Meta day and undefined cost, payment-proof precedence, all existing navigation routes, and preservation of source history and schedules. Browser visual QA is unavailable in this environment; local HTTP and JavaScript behavior checks are available.
 
 This directory contains the public built dashboard and aggregate data only. It contains no Meta token or raw ad exports.
 
