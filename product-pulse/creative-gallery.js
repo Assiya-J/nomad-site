@@ -43,6 +43,6 @@ function renderCreativeGallery(){
 function wireCreativeGallery(){if(typeof wireCreativeStrategy==='function')wireCreativeStrategy();
  for(const [id,change] of [['creativeProduct',e=>{creativeProduct=e.value;creativeCampaign='all';creativeAdset='all'}],['creativeDays',e=>{creativeDays=Number(e.value)}],['creativeSort',e=>{creativeSort=e.value}],['creativeCampaign',e=>{creativeCampaign=e.value;creativeAdset='all'}],['creativeAdset',e=>{creativeAdset=e.value}],['creativePlatform',e=>{creativePlatform=e.value}],['creativeMatureOnly',e=>{creativeMatureOnly=e.checked}]]){const el=$('#'+id);if(el)el.onchange=()=>{change(el);render()}}
  document.querySelectorAll('[data-creative-expand]').forEach(b=>b.onclick=()=>{creativeExpanded.add(b.dataset.creativeExpand);render()});
- document.querySelectorAll('[data-open-creatives]').forEach(b=>b.onclick=()=>{view='creatives';history.replaceState(null,'','#creatives');render();window.scrollTo({top:0})});
+ document.querySelectorAll('[data-open-creatives]').forEach(b=>b.onclick=()=>pulseNavigate('creatives'));
 }
 function creativeShortcut(){return '<section class="card creative-shortcut"><div><h2>Какие креативы дают результат</h2><p>Реальные картинки из Meta, расходы и результаты рядом с каждым объявлением.</p></div><button type="button" data-open-creatives>Открыть креативы</button></section>'}
