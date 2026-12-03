@@ -5,7 +5,7 @@
 
 ## Что подготовлено
 
-- Workflow «Product Pulse cloud update» с расписанием 09:00 Asia/Almaty.
+- Workflow «Product Pulse cloud update» с расписанием 04:00 UTC — 09:00 Asia/Almaty (UTC+5).
 - Четыре существующие выгрузки активности Hemily и 11 дополнительных источников общей сводки.
 - Существующие определения: DAU по полезному действию, отдельные открытия, rolling WAU/MAU,
   зрелые календарные D1/D7/D30. Определения Hemily остаются proposed.
