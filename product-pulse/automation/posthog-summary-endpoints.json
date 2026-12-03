@@ -1,0 +1,1602 @@
+{
+  "version": 1,
+  "project_id": 706459,
+  "host": "https://us.posthog.com",
+  "source_timezone": "UTC",
+  "status": "active",
+  "sources": {
+    "hemily_requests": {
+      "name": "pulse_hemily_request_audiences",
+      "version": 1,
+      "kind": "TrendsQuery",
+      "metric_origin": "hemily_request_accounts_v1_production",
+      "definition_status": "proposed",
+      "query": {
+        "kind": "TrendsQuery",
+        "series": [
+          {
+            "kind": "EventsNode",
+            "math": "dau",
+            "name": "account_active",
+            "event": "account_active",
+            "properties": [
+              {
+                "key": "activity_kind",
+                "type": "event",
+                "value": [
+                  "text_request_submitted",
+                  "voice_request_submitted",
+                  "widget_action_submitted"
+                ],
+                "operator": "exact"
+              }
+            ],
+            "custom_name": "DAU"
+          },
+          {
+            "kind": "EventsNode",
+            "math": "weekly_active",
+            "name": "account_active",
+            "event": "account_active",
+            "properties": [
+              {
+                "key": "activity_kind",
+                "type": "event",
+                "value": [
+                  "text_request_submitted",
+                  "voice_request_submitted",
+                  "widget_action_submitted"
+                ],
+                "operator": "exact"
+              }
+            ],
+            "custom_name": "WAU"
+          },
+          {
+            "kind": "EventsNode",
+            "math": "monthly_active",
+            "name": "account_active",
+            "event": "account_active",
+            "properties": [
+              {
+                "key": "activity_kind",
+                "type": "event",
+                "value": [
+                  "text_request_submitted",
+                  "voice_request_submitted",
+                  "widget_action_submitted"
+                ],
+                "operator": "exact"
+              }
+            ],
+            "custom_name": "MAU"
+          }
+        ],
+        "version": 4,
+        "interval": "day",
+        "dateRange": {
+          "date_from": "-30dStart",
+          "date_to": "-1dEnd",
+          "explicitDate": false,
+          "excludeIncompletePeriods": false
+        },
+        "properties": [
+          {
+            "key": "analytics_environment",
+            "type": "event",
+            "value": [
+              "production"
+            ],
+            "operator": "exact"
+          },
+          {
+            "key": "$app_namespace",
+            "type": "event",
+            "value": [
+              "com.hemily.hub"
+            ],
+            "operator": "exact"
+          },
+          {
+            "key": "qa_run_id",
+            "type": "event",
+            "operator": "is_not_set"
+          }
+        ],
+        "trendsFilter": {
+          "display": "ActionsLineGraph",
+          "showLegend": true,
+          "hideWeekends": false,
+          "metricSummary": "total",
+          "legendPosition": "bottom",
+          "yAxisScaleType": "linear",
+          "showAnnotations": true,
+          "metricShowChange": true,
+          "yAxisStartAtZero": true,
+          "showMultipleYAxes": false,
+          "showValuesOnSeries": false,
+          "smoothingIntervals": 1,
+          "showPercentStackView": false,
+          "stackBreakdownValues": false,
+          "aggregationAxisFormat": "numeric",
+          "resultCustomizationBy": "value",
+          "excludeBoxPlotOutliers": true,
+          "metricColorByDirection": false,
+          "showAlertThresholdLines": false
+        },
+        "filterTestAccounts": true
+      },
+      "data_freshness_seconds": 3600,
+      "is_materialized": true
+    },
+    "hemily_opened": {
+      "name": "pulse_hemily_opened_audiences",
+      "version": 1,
+      "kind": "TrendsQuery",
+      "metric_origin": "hemily_active_accounts_v1_production",
+      "definition_status": "proposed",
+      "query": {
+        "kind": "TrendsQuery",
+        "series": [
+          {
+            "kind": "EventsNode",
+            "math": "dau",
+            "name": "account_active",
+            "event": "account_active",
+            "properties": [
+              {
+                "key": "activity_kind",
+                "type": "event",
+                "value": [
+                  "opened"
+                ],
+                "operator": "exact"
+              }
+            ],
+            "custom_name": "DAU"
+          },
+          {
+            "kind": "EventsNode",
+            "math": "weekly_active",
+            "name": "account_active",
+            "event": "account_active",
+            "properties": [
+              {
+                "key": "activity_kind",
+                "type": "event",
+                "value": [
+                  "opened"
+                ],
+                "operator": "exact"
+              }
+            ],
+            "custom_name": "WAU"
+          },
+          {
+            "kind": "EventsNode",
+            "math": "monthly_active",
+            "name": "account_active",
+            "event": "account_active",
+            "properties": [
+              {
+                "key": "activity_kind",
+                "type": "event",
+                "value": [
+                  "opened"
+                ],
+                "operator": "exact"
+              }
+            ],
+            "custom_name": "MAU"
+          }
+        ],
+        "version": 4,
+        "interval": "day",
+        "dateRange": {
+          "date_from": "-30dStart",
+          "date_to": "-1dEnd",
+          "explicitDate": false,
+          "excludeIncompletePeriods": false
+        },
+        "properties": [
+          {
+            "key": "analytics_environment",
+            "type": "event",
+            "value": [
+              "production"
+            ],
+            "operator": "exact"
+          },
+          {
+            "key": "$app_namespace",
+            "type": "event",
+            "value": [
+              "com.hemily.hub"
+            ],
+            "operator": "exact"
+          },
+          {
+            "key": "qa_run_id",
+            "type": "event",
+            "operator": "is_not_set"
+          }
+        ],
+        "trendsFilter": {
+          "display": "ActionsLineGraph",
+          "showLegend": true,
+          "hideWeekends": false,
+          "metricSummary": "total",
+          "legendPosition": "bottom",
+          "yAxisScaleType": "linear",
+          "showAnnotations": true,
+          "metricShowChange": true,
+          "yAxisStartAtZero": true,
+          "showMultipleYAxes": false,
+          "showValuesOnSeries": false,
+          "smoothingIntervals": 1,
+          "showPercentStackView": false,
+          "stackBreakdownValues": false,
+          "aggregationAxisFormat": "numeric",
+          "resultCustomizationBy": "value",
+          "excludeBoxPlotOutliers": true,
+          "metricColorByDirection": false,
+          "showAlertThresholdLines": false
+        },
+        "filterTestAccounts": true
+      },
+      "data_freshness_seconds": 3600,
+      "is_materialized": true
+    },
+    "hemily_retention": {
+      "name": "pulse_hemily_calendar_retention",
+      "version": 1,
+      "kind": "HogQLQuery",
+      "metric_origin": "hemily_calendar_retention_v1_production",
+      "definition_status": "proposed",
+      "query": {
+        "kind": "HogQLQuery",
+        "query": "WITH\n    toDate(toTimeZone(now(), 'UTC')) AS today_utc,\n    base AS (\nSELECT\n    timestamp,\n    event,\n    if(event = 'account_identity_linked', coalesce(properties.account_ref, ''), distinct_id) AS account_key,\n    coalesce(properties.result_id, '') AS result_id,\n    coalesce(properties.result_kind, '') AS result_kind,\n    coalesce(properties.definition_version, '') AS definition_version,\n    coalesce(properties.activity_kind, '') AS activity_kind,\n    coalesce(properties.engagement_version, '') AS engagement_version,\n    coalesce(properties.evidence, '') AS evidence,\n    coalesce(properties.tool_ref, '') AS tool_ref,\n    coalesce(properties.channel, '') AS channel\nFROM events\nWHERE timestamp >= toDateTime('2020-01-01 00:00:00', 'UTC')\n    AND timestamp < toStartOfDay(now(), 'UTC')\n    AND event IN ('account_active', 'account_identity_linked', 'conversation_result_reached',\n        'widget_creation_confirmed', 'service_connection_completed', 'product_result_reached')\n    AND properties.analytics_environment = 'production'\n    AND properties.$app_namespace = 'com.hemily.hub'\n    AND properties.qa_run_id IS NULL\n    AND person_id NOT IN COHORT 686435\n    ),\n    account_history AS (\n        SELECT account_key,\n            min(if(event = 'account_active' AND activity_kind = 'opened', timestamp, NULL)) AS opened_at,\n            min(if(event = 'account_identity_linked' AND definition_version = 'identity_bridge_v1', timestamp, NULL)) AS entry_at,\n            groupArrayIf(timestamp, event = 'account_active' AND activity_kind = 'opened') AS opened_times,\n            min(if(engagement_version = 'engagement_v1', timestamp, NULL)) AS measured_from,\n            groupArray(tuple(timestamp, engagement_version)) AS activity_versions,\n            arraySort(e -> tuple(e.1, e.2, e.3), groupArrayIf(tuple(timestamp, event, concat(event, ':', result_id), tool_ref, channel),\n                result_id != '' AND (\n    (event = 'conversation_result_reached' AND definition_version = 'conversation_v1'\n        AND result_kind = 'completed_exchange' AND channel IN ('text', 'voice')\n        AND evidence IN ('visible_final_response', 'finished_audio_drained'))\n    OR (event = 'widget_creation_confirmed' AND definition_version = 'activation_v2'\n        AND evidence = 'hub_persisted_creation_time')\n    OR (event = 'service_connection_completed' AND definition_version = 'activation_v2'\n        AND evidence = 'server_authorization_ack')\n    OR (event = 'product_result_reached' AND result_kind = 'widget_state_committed'\n        AND evidence = 'hub_state_ack')))) AS raw_results\n        FROM base\n        WHERE startsWith(account_key, 'hemily-account-v1-')\n        GROUP BY account_key\n    ),\n    deduplicated AS (\n        SELECT *, arrayMap(key -> arrayFirst(e -> e.3 = key, raw_results),\n            arrayDistinct(arrayMap(e -> e.3, raw_results))) AS result_events\n        FROM account_history\n    ),\n    branches AS (\n        SELECT *,\n            arraySort(e -> tuple(e.1, e.2, e.3), arrayFilter(e -> e.2 IN ('conversation_result_reached',\n                'widget_creation_confirmed', 'service_connection_completed')\n                AND entry_at IS NOT NULL AND e.1 >= entry_at AND e.1 < entry_at + INTERVAL 7 DAY,\n                result_events)) AS activations,\n            arraySort(e -> tuple(e.1, e.2, e.3), arrayFilter(e -> e.2 = 'conversation_result_reached', result_events)) AS conversations,\n            arraySort(e -> tuple(e.1, e.2, e.3), arrayFilter(e -> e.2 = 'conversation_result_reached' AND e.5 = 'text', result_events)) AS texts,\n            arraySort(e -> tuple(e.1, e.2, e.3), arrayFilter(e -> e.2 = 'conversation_result_reached' AND e.5 = 'voice', result_events)) AS voices\n        FROM deduplicated\n    ),\n    accounts AS (\n        SELECT *,\n            if(empty(activations), NULL, activations[1].1) AS activated_at,\n            if(empty(activations), '', activations[1].3) AS activation_key,\n            if(empty(conversations), NULL, conversations[1].1) AS conversation_at,\n            if(empty(conversations), '', conversations[1].3) AS conversation_key,\n            if(empty(texts), NULL, texts[1].1) AS text_at,\n            if(empty(voices), NULL, voices[1].1) AS voice_at\n        FROM branches\n    ),\n    anchors AS (\n        SELECT *, arrayJoin([\n            tuple('Открытие → открытие', opened_at, 'opened'),\n            tuple('Активация v2 → открытие', activated_at, 'opened'),\n            tuple('Активация v2 → результат', activated_at, 'useful'),\n            tuple('Разговор → разговор', conversation_at, 'conversation'),\n            tuple('Текст → текст', text_at, 'text'),\n            tuple('Голос → голос', voice_at, 'voice')]) AS anchor,\n            anchor.1 AS label, anchor.2 AS start_at, anchor.3 AS return_kind,\n            toDate(toTimeZone(start_at, 'UTC')) AS start_day\n        FROM accounts\n    ),\n    stats AS (\n        SELECT label,\n            countIf(start_day + INTERVAL 1 DAY < today_utc) AS n1,\n            countIf(start_day + INTERVAL 1 DAY < today_utc AND if(return_kind = 'opened',\n                    arrayExists(t -> toDate(toTimeZone(t, 'UTC')) = start_day + INTERVAL 1 DAY, opened_times),\n                    arrayExists(e -> toDate(toTimeZone(e.1, 'UTC')) = start_day + INTERVAL 1 DAY AND (\n                        (return_kind = 'useful' AND e.2 IN ('conversation_result_reached', 'product_result_reached'))\n                        OR (return_kind = 'conversation' AND e.2 = 'conversation_result_reached')\n                        OR (return_kind = 'text' AND e.2 = 'conversation_result_reached' AND e.5 = 'text')\n                        OR (return_kind = 'voice' AND e.2 = 'conversation_result_reached' AND e.5 = 'voice')),\n                    result_events))) AS r1,\n            countIf(start_day + INTERVAL 7 DAY < today_utc) AS n7,\n            countIf(start_day + INTERVAL 7 DAY < today_utc AND if(return_kind = 'opened',\n                    arrayExists(t -> toDate(toTimeZone(t, 'UTC')) = start_day + INTERVAL 7 DAY, opened_times),\n                    arrayExists(e -> toDate(toTimeZone(e.1, 'UTC')) = start_day + INTERVAL 7 DAY AND (\n                        (return_kind = 'useful' AND e.2 IN ('conversation_result_reached', 'product_result_reached'))\n                        OR (return_kind = 'conversation' AND e.2 = 'conversation_result_reached')\n                        OR (return_kind = 'text' AND e.2 = 'conversation_result_reached' AND e.5 = 'text')\n                        OR (return_kind = 'voice' AND e.2 = 'conversation_result_reached' AND e.5 = 'voice')),\n                    result_events))) AS r7,\n            countIf(start_day + INTERVAL 30 DAY < today_utc) AS n30,\n            countIf(start_day + INTERVAL 30 DAY < today_utc AND if(return_kind = 'opened',\n                    arrayExists(t -> toDate(toTimeZone(t, 'UTC')) = start_day + INTERVAL 30 DAY, opened_times),\n                    arrayExists(e -> toDate(toTimeZone(e.1, 'UTC')) = start_day + INTERVAL 30 DAY AND (\n                        (return_kind = 'useful' AND e.2 IN ('conversation_result_reached', 'product_result_reached'))\n                        OR (return_kind = 'conversation' AND e.2 = 'conversation_result_reached')\n                        OR (return_kind = 'text' AND e.2 = 'conversation_result_reached' AND e.5 = 'text')\n                        OR (return_kind = 'voice' AND e.2 = 'conversation_result_reached' AND e.5 = 'voice')),\n                    result_events))) AS r30\n        FROM anchors\n        WHERE start_at IS NOT NULL AND start_day >= today_utc - INTERVAL 90 DAY AND start_day < today_utc\n        GROUP BY label\n    )\nSELECT\n    labels.label AS `Когорта`,\n    if(coalesce(stats.n1, 0) = 0, NULL, concat(toString(round(100.0 * stats.r1 / nullIf(stats.n1, 0), 1)), '% · ', toString(stats.r1), '/', toString(stats.n1))) AS D1,\n    coalesce(stats.n1, 0) AS d1_eligible,\n    coalesce(stats.r1, 0) AS d1_returned,\n    if(coalesce(stats.n7, 0) = 0, NULL, concat(toString(round(100.0 * stats.r7 / nullIf(stats.n7, 0), 1)), '% · ', toString(stats.r7), '/', toString(stats.n7))) AS D7,\n    coalesce(stats.n7, 0) AS d7_eligible,\n    coalesce(stats.r7, 0) AS d7_returned,\n    if(coalesce(stats.n30, 0) = 0, NULL, concat(toString(round(100.0 * stats.r30 / nullIf(stats.n30, 0), 1)), '% · ', toString(stats.r30), '/', toString(stats.n30))) AS D30,\n    coalesce(stats.n30, 0) AS d30_eligible,\n    coalesce(stats.r30, 0) AS d30_returned\nFROM (SELECT arrayJoin(['Открытие → открытие', 'Активация v2 → открытие', 'Активация v2 → результат', 'Разговор → разговор', 'Текст → текст', 'Голос → голос'] ) AS label) AS labels\nLEFT JOIN stats ON labels.label = stats.label\nORDER BY indexOf(['Открытие → открытие', 'Активация v2 → открытие', 'Активация v2 → результат', 'Разговор → разговор', 'Текст → текст', 'Голос → голос'], labels.label)"
+      },
+      "data_freshness_seconds": 3600,
+      "is_materialized": true
+    },
+    "fit_journal_usage": {
+      "name": "pulse_fit_journal_usage",
+      "version": 1,
+      "kind": "TrendsQuery",
+      "definition_status": "working",
+      "query": {
+        "kind": "TrendsQuery",
+        "dateRange": {
+          "date_from": "-30dStart",
+          "date_to": "-1dEnd",
+          "explicitDate": false,
+          "excludeIncompletePeriods": false
+        },
+        "interval": "day",
+        "filterTestAccounts": true,
+        "properties": [
+          {
+            "type": "event",
+            "key": "app_build",
+            "operator": "exact",
+            "value": [
+              "release"
+            ]
+          },
+          {
+            "type": "event",
+            "key": "$is_emulator",
+            "operator": "exact",
+            "value": [
+              "false"
+            ]
+          },
+          {
+            "type": "event",
+            "key": "$is_sideloaded",
+            "operator": "exact",
+            "value": [
+              "false"
+            ]
+          },
+          {
+            "key": "product_app",
+            "operator": "exact",
+            "type": "event",
+            "value": [
+              "fit_journal"
+            ]
+          }
+        ],
+        "series": [
+          {
+            "kind": "GroupNode",
+            "operator": "OR",
+            "name": "fit_journal_set_logged:dau",
+            "math": "dau",
+            "nodes": [
+              {
+                "kind": "EventsNode",
+                "event": "fit_journal_set_logged",
+                "math": "dau",
+                "custom_name": "fit_journal_set_logged:dau",
+                "name": "Google Play",
+                "properties": [
+                  {
+                    "key": "app_distribution",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "play_store"
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "EventsNode",
+                "event": "fit_journal_set_logged",
+                "math": "dau",
+                "custom_name": "fit_journal_set_logged:dau",
+                "name": "iOS release, no TestFlight",
+                "properties": [
+                  {
+                    "key": "app_platform",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "ios"
+                    ]
+                  },
+                  {
+                    "key": "$is_testflight",
+                    "type": "event",
+                    "operator": "is_not",
+                    "value": [
+                      "true"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "GroupNode",
+            "operator": "OR",
+            "name": "fit_journal_set_logged:weekly_active",
+            "math": "weekly_active",
+            "nodes": [
+              {
+                "kind": "EventsNode",
+                "event": "fit_journal_set_logged",
+                "math": "weekly_active",
+                "custom_name": "fit_journal_set_logged:weekly_active",
+                "name": "Google Play",
+                "properties": [
+                  {
+                    "key": "app_distribution",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "play_store"
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "EventsNode",
+                "event": "fit_journal_set_logged",
+                "math": "weekly_active",
+                "custom_name": "fit_journal_set_logged:weekly_active",
+                "name": "iOS release, no TestFlight",
+                "properties": [
+                  {
+                    "key": "app_platform",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "ios"
+                    ]
+                  },
+                  {
+                    "key": "$is_testflight",
+                    "type": "event",
+                    "operator": "is_not",
+                    "value": [
+                      "true"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "GroupNode",
+            "operator": "OR",
+            "name": "fit_journal_set_logged:monthly_active",
+            "math": "monthly_active",
+            "nodes": [
+              {
+                "kind": "EventsNode",
+                "event": "fit_journal_set_logged",
+                "math": "monthly_active",
+                "custom_name": "fit_journal_set_logged:monthly_active",
+                "name": "Google Play",
+                "properties": [
+                  {
+                    "key": "app_distribution",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "play_store"
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "EventsNode",
+                "event": "fit_journal_set_logged",
+                "math": "monthly_active",
+                "custom_name": "fit_journal_set_logged:monthly_active",
+                "name": "iOS release, no TestFlight",
+                "properties": [
+                  {
+                    "key": "app_platform",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "ios"
+                    ]
+                  },
+                  {
+                    "key": "$is_testflight",
+                    "type": "event",
+                    "operator": "is_not",
+                    "value": [
+                      "true"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "GroupNode",
+            "operator": "OR",
+            "name": "fit_journal_set_logged:total",
+            "math": "total",
+            "nodes": [
+              {
+                "kind": "EventsNode",
+                "event": "fit_journal_set_logged",
+                "math": "total",
+                "custom_name": "fit_journal_set_logged:total",
+                "name": "Google Play",
+                "properties": [
+                  {
+                    "key": "app_distribution",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "play_store"
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "EventsNode",
+                "event": "fit_journal_set_logged",
+                "math": "total",
+                "custom_name": "fit_journal_set_logged:total",
+                "name": "iOS release, no TestFlight",
+                "properties": [
+                  {
+                    "key": "app_platform",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "ios"
+                    ]
+                  },
+                  {
+                    "key": "$is_testflight",
+                    "type": "event",
+                    "operator": "is_not",
+                    "value": [
+                      "true"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "GroupNode",
+            "operator": "OR",
+            "name": "fit_journal_app_opened:dau",
+            "math": "dau",
+            "nodes": [
+              {
+                "kind": "EventsNode",
+                "event": "fit_journal_app_opened",
+                "math": "dau",
+                "custom_name": "fit_journal_app_opened:dau",
+                "name": "Google Play",
+                "properties": [
+                  {
+                    "key": "app_distribution",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "play_store"
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "EventsNode",
+                "event": "fit_journal_app_opened",
+                "math": "dau",
+                "custom_name": "fit_journal_app_opened:dau",
+                "name": "iOS release, no TestFlight",
+                "properties": [
+                  {
+                    "key": "app_platform",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "ios"
+                    ]
+                  },
+                  {
+                    "key": "$is_testflight",
+                    "type": "event",
+                    "operator": "is_not",
+                    "value": [
+                      "true"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "GroupNode",
+            "operator": "OR",
+            "name": "fit_journal_app_opened:weekly_active",
+            "math": "weekly_active",
+            "nodes": [
+              {
+                "kind": "EventsNode",
+                "event": "fit_journal_app_opened",
+                "math": "weekly_active",
+                "custom_name": "fit_journal_app_opened:weekly_active",
+                "name": "Google Play",
+                "properties": [
+                  {
+                    "key": "app_distribution",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "play_store"
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "EventsNode",
+                "event": "fit_journal_app_opened",
+                "math": "weekly_active",
+                "custom_name": "fit_journal_app_opened:weekly_active",
+                "name": "iOS release, no TestFlight",
+                "properties": [
+                  {
+                    "key": "app_platform",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "ios"
+                    ]
+                  },
+                  {
+                    "key": "$is_testflight",
+                    "type": "event",
+                    "operator": "is_not",
+                    "value": [
+                      "true"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "GroupNode",
+            "operator": "OR",
+            "name": "fit_journal_app_opened:monthly_active",
+            "math": "monthly_active",
+            "nodes": [
+              {
+                "kind": "EventsNode",
+                "event": "fit_journal_app_opened",
+                "math": "monthly_active",
+                "custom_name": "fit_journal_app_opened:monthly_active",
+                "name": "Google Play",
+                "properties": [
+                  {
+                    "key": "app_distribution",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "play_store"
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "EventsNode",
+                "event": "fit_journal_app_opened",
+                "math": "monthly_active",
+                "custom_name": "fit_journal_app_opened:monthly_active",
+                "name": "iOS release, no TestFlight",
+                "properties": [
+                  {
+                    "key": "app_platform",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "ios"
+                    ]
+                  },
+                  {
+                    "key": "$is_testflight",
+                    "type": "event",
+                    "operator": "is_not",
+                    "value": [
+                      "true"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "GroupNode",
+            "operator": "OR",
+            "name": "fit_journal_app_opened:total",
+            "math": "total",
+            "nodes": [
+              {
+                "kind": "EventsNode",
+                "event": "fit_journal_app_opened",
+                "math": "total",
+                "custom_name": "fit_journal_app_opened:total",
+                "name": "Google Play",
+                "properties": [
+                  {
+                    "key": "app_distribution",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "play_store"
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "EventsNode",
+                "event": "fit_journal_app_opened",
+                "math": "total",
+                "custom_name": "fit_journal_app_opened:total",
+                "name": "iOS release, no TestFlight",
+                "properties": [
+                  {
+                    "key": "app_platform",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "ios"
+                    ]
+                  },
+                  {
+                    "key": "$is_testflight",
+                    "type": "event",
+                    "operator": "is_not",
+                    "value": [
+                      "true"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "data_freshness_seconds": 3600,
+      "is_materialized": true
+    },
+    "fit_journal_d1": {
+      "name": "pulse_fit_journal_retention_d1",
+      "version": 1,
+      "kind": "RetentionQuery",
+      "definition_status": "working",
+      "app": "fit_journal",
+      "horizon": 1,
+      "query": {
+        "dateRange": {
+          "date_from": "2026-10-23",
+          "date_to": "-2dEnd",
+          "explicitDate": false
+        },
+        "filterTestAccounts": true,
+        "kind": "RetentionQuery",
+        "properties": [
+          {
+            "key": "product_app",
+            "operator": "exact",
+            "type": "event",
+            "value": "fit_journal"
+          },
+          {
+            "key": "app_distribution",
+            "operator": "exact",
+            "type": "event",
+            "value": "play_store"
+          },
+          {
+            "key": "app_build",
+            "operator": "exact",
+            "type": "event",
+            "value": "release"
+          },
+          {
+            "key": "$is_emulator",
+            "operator": "exact",
+            "type": "event",
+            "value": "false"
+          },
+          {
+            "key": "$is_sideloaded",
+            "operator": "exact",
+            "type": "event",
+            "value": "false"
+          }
+        ],
+        "retentionFilter": {
+          "aggregationPropertyType": "event",
+          "aggregationType": "count",
+          "cumulative": false,
+          "period": "Day",
+          "retentionReference": "total",
+          "retentionType": "retention_first_ever_occurrence",
+          "returningEntity": {
+            "id": "fit_journal_set_logged",
+            "name": "fit_journal_set_logged",
+            "type": "events"
+          },
+          "targetEntity": {
+            "id": "fit_journal_set_logged",
+            "name": "fit_journal_set_logged",
+            "type": "events"
+          },
+          "timeWindowMode": "strict_calendar_dates",
+          "totalIntervals": 2
+        }
+      },
+      "data_freshness_seconds": 3600,
+      "is_materialized": true
+    },
+    "fit_journal_d7": {
+      "name": "pulse_fit_journal_retention_d7",
+      "version": 1,
+      "kind": "RetentionQuery",
+      "definition_status": "working",
+      "app": "fit_journal",
+      "horizon": 7,
+      "query": {
+        "dateRange": {
+          "date_from": "2026-10-23",
+          "date_to": "-8dEnd",
+          "explicitDate": false
+        },
+        "filterTestAccounts": true,
+        "kind": "RetentionQuery",
+        "properties": [
+          {
+            "key": "product_app",
+            "operator": "exact",
+            "type": "event",
+            "value": "fit_journal"
+          },
+          {
+            "key": "app_distribution",
+            "operator": "exact",
+            "type": "event",
+            "value": "play_store"
+          },
+          {
+            "key": "app_build",
+            "operator": "exact",
+            "type": "event",
+            "value": "release"
+          },
+          {
+            "key": "$is_emulator",
+            "operator": "exact",
+            "type": "event",
+            "value": "false"
+          },
+          {
+            "key": "$is_sideloaded",
+            "operator": "exact",
+            "type": "event",
+            "value": "false"
+          }
+        ],
+        "retentionFilter": {
+          "aggregationPropertyType": "event",
+          "aggregationType": "count",
+          "cumulative": false,
+          "period": "Day",
+          "retentionReference": "total",
+          "retentionType": "retention_first_ever_occurrence",
+          "returningEntity": {
+            "id": "fit_journal_set_logged",
+            "name": "fit_journal_set_logged",
+            "type": "events"
+          },
+          "targetEntity": {
+            "id": "fit_journal_set_logged",
+            "name": "fit_journal_set_logged",
+            "type": "events"
+          },
+          "timeWindowMode": "strict_calendar_dates",
+          "totalIntervals": 8
+        }
+      },
+      "data_freshness_seconds": 3600,
+      "is_materialized": true
+    },
+    "fit_journal_d30": {
+      "name": "pulse_fit_journal_retention_d30",
+      "version": 1,
+      "kind": "RetentionQuery",
+      "definition_status": "working",
+      "app": "fit_journal",
+      "horizon": 30,
+      "query": {
+        "dateRange": {
+          "date_from": "2026-10-23",
+          "date_to": "-31dEnd",
+          "explicitDate": false
+        },
+        "filterTestAccounts": true,
+        "kind": "RetentionQuery",
+        "properties": [
+          {
+            "key": "product_app",
+            "operator": "exact",
+            "type": "event",
+            "value": "fit_journal"
+          },
+          {
+            "key": "app_distribution",
+            "operator": "exact",
+            "type": "event",
+            "value": "play_store"
+          },
+          {
+            "key": "app_build",
+            "operator": "exact",
+            "type": "event",
+            "value": "release"
+          },
+          {
+            "key": "$is_emulator",
+            "operator": "exact",
+            "type": "event",
+            "value": "false"
+          },
+          {
+            "key": "$is_sideloaded",
+            "operator": "exact",
+            "type": "event",
+            "value": "false"
+          }
+        ],
+        "retentionFilter": {
+          "aggregationPropertyType": "event",
+          "aggregationType": "count",
+          "cumulative": false,
+          "period": "Day",
+          "retentionReference": "total",
+          "retentionType": "retention_first_ever_occurrence",
+          "returningEntity": {
+            "id": "fit_journal_set_logged",
+            "name": "fit_journal_set_logged",
+            "type": "events"
+          },
+          "targetEntity": {
+            "id": "fit_journal_set_logged",
+            "name": "fit_journal_set_logged",
+            "type": "events"
+          },
+          "timeWindowMode": "strict_calendar_dates",
+          "totalIntervals": 31
+        }
+      },
+      "data_freshness_seconds": 3600,
+      "is_materialized": true
+    },
+    "stock_pulse_usage": {
+      "name": "pulse_stock_pulse_usage",
+      "version": 1,
+      "kind": "TrendsQuery",
+      "definition_status": "working",
+      "query": {
+        "kind": "TrendsQuery",
+        "dateRange": {
+          "date_from": "-30dStart",
+          "date_to": "-1dEnd",
+          "explicitDate": false,
+          "excludeIncompletePeriods": false
+        },
+        "interval": "day",
+        "filterTestAccounts": true,
+        "properties": [
+          {
+            "type": "event",
+            "key": "app_build",
+            "operator": "exact",
+            "value": [
+              "release"
+            ]
+          },
+          {
+            "type": "event",
+            "key": "$is_emulator",
+            "operator": "exact",
+            "value": [
+              "false"
+            ]
+          },
+          {
+            "type": "event",
+            "key": "$is_sideloaded",
+            "operator": "exact",
+            "value": [
+              "false"
+            ]
+          },
+          {
+            "key": "product_app",
+            "operator": "exact",
+            "type": "event",
+            "value": [
+              "stock_pulse"
+            ]
+          }
+        ],
+        "series": [
+          {
+            "kind": "GroupNode",
+            "operator": "OR",
+            "name": "stock_pulse_signal_detail_loaded:dau",
+            "math": "dau",
+            "nodes": [
+              {
+                "kind": "EventsNode",
+                "event": "stock_pulse_signal_detail_loaded",
+                "math": "dau",
+                "custom_name": "stock_pulse_signal_detail_loaded:dau",
+                "name": "Google Play",
+                "properties": [
+                  {
+                    "key": "app_distribution",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "play_store"
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "EventsNode",
+                "event": "stock_pulse_signal_detail_loaded",
+                "math": "dau",
+                "custom_name": "stock_pulse_signal_detail_loaded:dau",
+                "name": "iOS release, no TestFlight",
+                "properties": [
+                  {
+                    "key": "app_platform",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "ios"
+                    ]
+                  },
+                  {
+                    "key": "$is_testflight",
+                    "type": "event",
+                    "operator": "is_not",
+                    "value": [
+                      "true"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "GroupNode",
+            "operator": "OR",
+            "name": "stock_pulse_signal_detail_loaded:weekly_active",
+            "math": "weekly_active",
+            "nodes": [
+              {
+                "kind": "EventsNode",
+                "event": "stock_pulse_signal_detail_loaded",
+                "math": "weekly_active",
+                "custom_name": "stock_pulse_signal_detail_loaded:weekly_active",
+                "name": "Google Play",
+                "properties": [
+                  {
+                    "key": "app_distribution",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "play_store"
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "EventsNode",
+                "event": "stock_pulse_signal_detail_loaded",
+                "math": "weekly_active",
+                "custom_name": "stock_pulse_signal_detail_loaded:weekly_active",
+                "name": "iOS release, no TestFlight",
+                "properties": [
+                  {
+                    "key": "app_platform",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "ios"
+                    ]
+                  },
+                  {
+                    "key": "$is_testflight",
+                    "type": "event",
+                    "operator": "is_not",
+                    "value": [
+                      "true"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "GroupNode",
+            "operator": "OR",
+            "name": "stock_pulse_signal_detail_loaded:monthly_active",
+            "math": "monthly_active",
+            "nodes": [
+              {
+                "kind": "EventsNode",
+                "event": "stock_pulse_signal_detail_loaded",
+                "math": "monthly_active",
+                "custom_name": "stock_pulse_signal_detail_loaded:monthly_active",
+                "name": "Google Play",
+                "properties": [
+                  {
+                    "key": "app_distribution",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "play_store"
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "EventsNode",
+                "event": "stock_pulse_signal_detail_loaded",
+                "math": "monthly_active",
+                "custom_name": "stock_pulse_signal_detail_loaded:monthly_active",
+                "name": "iOS release, no TestFlight",
+                "properties": [
+                  {
+                    "key": "app_platform",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "ios"
+                    ]
+                  },
+                  {
+                    "key": "$is_testflight",
+                    "type": "event",
+                    "operator": "is_not",
+                    "value": [
+                      "true"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "GroupNode",
+            "operator": "OR",
+            "name": "stock_pulse_signal_detail_loaded:total",
+            "math": "total",
+            "nodes": [
+              {
+                "kind": "EventsNode",
+                "event": "stock_pulse_signal_detail_loaded",
+                "math": "total",
+                "custom_name": "stock_pulse_signal_detail_loaded:total",
+                "name": "Google Play",
+                "properties": [
+                  {
+                    "key": "app_distribution",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "play_store"
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "EventsNode",
+                "event": "stock_pulse_signal_detail_loaded",
+                "math": "total",
+                "custom_name": "stock_pulse_signal_detail_loaded:total",
+                "name": "iOS release, no TestFlight",
+                "properties": [
+                  {
+                    "key": "app_platform",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "ios"
+                    ]
+                  },
+                  {
+                    "key": "$is_testflight",
+                    "type": "event",
+                    "operator": "is_not",
+                    "value": [
+                      "true"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "GroupNode",
+            "operator": "OR",
+            "name": "stock_pulse_app_opened:dau",
+            "math": "dau",
+            "nodes": [
+              {
+                "kind": "EventsNode",
+                "event": "stock_pulse_app_opened",
+                "math": "dau",
+                "custom_name": "stock_pulse_app_opened:dau",
+                "name": "Google Play",
+                "properties": [
+                  {
+                    "key": "app_distribution",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "play_store"
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "EventsNode",
+                "event": "stock_pulse_app_opened",
+                "math": "dau",
+                "custom_name": "stock_pulse_app_opened:dau",
+                "name": "iOS release, no TestFlight",
+                "properties": [
+                  {
+                    "key": "app_platform",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "ios"
+                    ]
+                  },
+                  {
+                    "key": "$is_testflight",
+                    "type": "event",
+                    "operator": "is_not",
+                    "value": [
+                      "true"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "GroupNode",
+            "operator": "OR",
+            "name": "stock_pulse_app_opened:weekly_active",
+            "math": "weekly_active",
+            "nodes": [
+              {
+                "kind": "EventsNode",
+                "event": "stock_pulse_app_opened",
+                "math": "weekly_active",
+                "custom_name": "stock_pulse_app_opened:weekly_active",
+                "name": "Google Play",
+                "properties": [
+                  {
+                    "key": "app_distribution",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "play_store"
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "EventsNode",
+                "event": "stock_pulse_app_opened",
+                "math": "weekly_active",
+                "custom_name": "stock_pulse_app_opened:weekly_active",
+                "name": "iOS release, no TestFlight",
+                "properties": [
+                  {
+                    "key": "app_platform",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "ios"
+                    ]
+                  },
+                  {
+                    "key": "$is_testflight",
+                    "type": "event",
+                    "operator": "is_not",
+                    "value": [
+                      "true"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "GroupNode",
+            "operator": "OR",
+            "name": "stock_pulse_app_opened:monthly_active",
+            "math": "monthly_active",
+            "nodes": [
+              {
+                "kind": "EventsNode",
+                "event": "stock_pulse_app_opened",
+                "math": "monthly_active",
+                "custom_name": "stock_pulse_app_opened:monthly_active",
+                "name": "Google Play",
+                "properties": [
+                  {
+                    "key": "app_distribution",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "play_store"
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "EventsNode",
+                "event": "stock_pulse_app_opened",
+                "math": "monthly_active",
+                "custom_name": "stock_pulse_app_opened:monthly_active",
+                "name": "iOS release, no TestFlight",
+                "properties": [
+                  {
+                    "key": "app_platform",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "ios"
+                    ]
+                  },
+                  {
+                    "key": "$is_testflight",
+                    "type": "event",
+                    "operator": "is_not",
+                    "value": [
+                      "true"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "GroupNode",
+            "operator": "OR",
+            "name": "stock_pulse_app_opened:total",
+            "math": "total",
+            "nodes": [
+              {
+                "kind": "EventsNode",
+                "event": "stock_pulse_app_opened",
+                "math": "total",
+                "custom_name": "stock_pulse_app_opened:total",
+                "name": "Google Play",
+                "properties": [
+                  {
+                    "key": "app_distribution",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "play_store"
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "EventsNode",
+                "event": "stock_pulse_app_opened",
+                "math": "total",
+                "custom_name": "stock_pulse_app_opened:total",
+                "name": "iOS release, no TestFlight",
+                "properties": [
+                  {
+                    "key": "app_platform",
+                    "type": "event",
+                    "operator": "exact",
+                    "value": [
+                      "ios"
+                    ]
+                  },
+                  {
+                    "key": "$is_testflight",
+                    "type": "event",
+                    "operator": "is_not",
+                    "value": [
+                      "true"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "data_freshness_seconds": 3600,
+      "is_materialized": true
+    },
+    "stock_pulse_d1": {
+      "name": "pulse_stock_pulse_retention_d1",
+      "version": 1,
+      "kind": "RetentionQuery",
+      "definition_status": "working",
+      "app": "stock_pulse",
+      "horizon": 1,
+      "query": {
+        "dateRange": {
+          "date_from": "2026-10-23",
+          "date_to": "-2dEnd",
+          "explicitDate": false
+        },
+        "filterTestAccounts": true,
+        "kind": "RetentionQuery",
+        "properties": [
+          {
+            "key": "product_app",
+            "operator": "exact",
+            "type": "event",
+            "value": "stock_pulse"
+          },
+          {
+            "key": "app_distribution",
+            "operator": "exact",
+            "type": "event",
+            "value": "play_store"
+          },
+          {
+            "key": "app_build",
+            "operator": "exact",
+            "type": "event",
+            "value": "release"
+          },
+          {
+            "key": "$is_emulator",
+            "operator": "exact",
+            "type": "event",
+            "value": "false"
+          },
+          {
+            "key": "$is_sideloaded",
+            "operator": "exact",
+            "type": "event",
+            "value": "false"
+          }
+        ],
+        "retentionFilter": {
+          "aggregationPropertyType": "event",
+          "aggregationType": "count",
+          "cumulative": false,
+          "period": "Day",
+          "retentionReference": "total",
+          "retentionType": "retention_first_ever_occurrence",
+          "returningEntity": {
+            "id": "stock_pulse_signal_detail_loaded",
+            "name": "stock_pulse_signal_detail_loaded",
+            "type": "events"
+          },
+          "targetEntity": {
+            "id": "stock_pulse_signal_detail_loaded",
+            "name": "stock_pulse_signal_detail_loaded",
+            "type": "events"
+          },
+          "timeWindowMode": "strict_calendar_dates",
+          "totalIntervals": 2
+        }
+      },
+      "data_freshness_seconds": 3600,
+      "is_materialized": true
+    },
+    "stock_pulse_d7": {
+      "name": "pulse_stock_pulse_retention_d7",
+      "version": 1,
+      "kind": "RetentionQuery",
+      "definition_status": "working",
+      "app": "stock_pulse",
+      "horizon": 7,
+      "query": {
+        "dateRange": {
+          "date_from": "2026-10-23",
+          "date_to": "-8dEnd",
+          "explicitDate": false
+        },
+        "filterTestAccounts": true,
+        "kind": "RetentionQuery",
+        "properties": [
+          {
+            "key": "product_app",
+            "operator": "exact",
+            "type": "event",
+            "value": "stock_pulse"
+          },
+          {
+            "key": "app_distribution",
+            "operator": "exact",
+            "type": "event",
+            "value": "play_store"
+          },
+          {
+            "key": "app_build",
+            "operator": "exact",
+            "type": "event",
+            "value": "release"
+          },
+          {
+            "key": "$is_emulator",
+            "operator": "exact",
+            "type": "event",
+            "value": "false"
+          },
+          {
+            "key": "$is_sideloaded",
+            "operator": "exact",
+            "type": "event",
+            "value": "false"
+          }
+        ],
+        "retentionFilter": {
+          "aggregationPropertyType": "event",
+          "aggregationType": "count",
+          "cumulative": false,
+          "period": "Day",
+          "retentionReference": "total",
+          "retentionType": "retention_first_ever_occurrence",
+          "returningEntity": {
+            "id": "stock_pulse_signal_detail_loaded",
+            "name": "stock_pulse_signal_detail_loaded",
+            "type": "events"
+          },
+          "targetEntity": {
+            "id": "stock_pulse_signal_detail_loaded",
+            "name": "stock_pulse_signal_detail_loaded",
+            "type": "events"
+          },
+          "timeWindowMode": "strict_calendar_dates",
+          "totalIntervals": 8
+        }
+      },
+      "data_freshness_seconds": 3600,
+      "is_materialized": true
+    },
+    "stock_pulse_d30": {
+      "name": "pulse_stock_pulse_retention_d30",
+      "version": 1,
+      "kind": "RetentionQuery",
+      "definition_status": "working",
+      "app": "stock_pulse",
+      "horizon": 30,
+      "query": {
+        "dateRange": {
+          "date_from": "2026-10-23",
+          "date_to": "-31dEnd",
+          "explicitDate": false
+        },
+        "filterTestAccounts": true,
+        "kind": "RetentionQuery",
+        "properties": [
+          {
+            "key": "product_app",
+            "operator": "exact",
+            "type": "event",
+            "value": "stock_pulse"
+          },
+          {
+            "key": "app_distribution",
+            "operator": "exact",
+            "type": "event",
+            "value": "play_store"
+          },
+          {
+            "key": "app_build",
+            "operator": "exact",
+            "type": "event",
+            "value": "release"
+          },
+          {
+            "key": "$is_emulator",
+            "operator": "exact",
+            "type": "event",
+            "value": "false"
+          },
+          {
+            "key": "$is_sideloaded",
+            "operator": "exact",
+            "type": "event",
+            "value": "false"
+          }
+        ],
+        "retentionFilter": {
+          "aggregationPropertyType": "event",
+          "aggregationType": "count",
+          "cumulative": false,
+          "period": "Day",
+          "retentionReference": "total",
+          "retentionType": "retention_first_ever_occurrence",
+          "returningEntity": {
+            "id": "stock_pulse_signal_detail_loaded",
+            "name": "stock_pulse_signal_detail_loaded",
+            "type": "events"
+          },
+          "targetEntity": {
+            "id": "stock_pulse_signal_detail_loaded",
+            "name": "stock_pulse_signal_detail_loaded",
+            "type": "events"
+          },
+          "timeWindowMode": "strict_calendar_dates",
+          "totalIntervals": 31
+        }
+      },
+      "data_freshness_seconds": 3600,
+      "is_materialized": true
+    }
+  },
+  "verified_as_of": "2026-12-02",
+  "verified_on": "2026-12-03"
+}
