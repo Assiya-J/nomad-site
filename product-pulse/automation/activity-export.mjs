@@ -48,7 +48,8 @@ export function queryPage(kind,asOf,offset=0,{daysBack=30,limit=50}={}){
 export function parseSqlPayload(value){
  let o=value;
  for(let depth=0;depth<8;depth++){
-  if(o?.isError||o?._responseBudget)throw Error('Incomplete PostHog response; previous files retained');
+  if(o?.isError){const timeout=/MCP request timed out/i.test(JSON.stringify(o.content||''));throw Object.assign(Error(timeout?'PostHog MCP request timed out; previous files retained':'PostHog query failed; previous files retained'),{code:timeout?'POSTHOG_TIMEOUT':'POSTHOG_QUERY_FAILED'});}
+  if(o?._responseBudget)throw Object.assign(Error('PostHog response shortened; previous files retained'),{code:'POSTHOG_RESPONSE_SHORTENED'});
   if(typeof o==='string'){try{o=JSON.parse(o);continue}catch{throw Error('Invalid PostHog JSON')}}
   if(typeof o?.results==='string'){
    const lines=o.results.split('\n').filter(l=>l.trim());if(lines.shift()!=='payload')throw Error('Unexpected PostHog columns');
@@ -61,9 +62,20 @@ export function parseSqlPayload(value){
  }
  throw Error('Missing complete PostHog results');
 }
-export async function collectDayActivity({executeSql,asOf,generatedAt,daysBack=30}){
- async function all(kind){const rows=[];for(let offset=0;offset<500000;offset+=50){const page=parseSqlPayload(await executeSql(queryPage(kind,asOf,offset,{daysBack})));if(page.length>50)throw Error('Invalid page length');rows.push(...page);if(page.length<50)return rows;}throw Error('Export page limit reached')}
- const [accounts,installations,bridges]=await Promise.all(['account','installation','bridges'].map(all));
+export async function collectDayActivity({executeSql,asOf,generatedAt,daysBack=30,onPage=()=>{},onRetry=()=>{},wait=ms=>new Promise(resolve=>setTimeout(resolve,ms))}){
+ async function all(kind){
+  const rows=[];let offset=0,limit=50,retries=0;
+  for(let pages=0;pages<20000;pages++){
+   let page;
+   try{page=parseSqlPayload(await executeSql(queryPage(kind,asOf,offset,{daysBack,limit}),{kind,offset,limit}));}
+   catch(error){if(error.code==='POSTHOG_TIMEOUT'&&retries<2){retries++;onRetry({kind,offset,attempt:retries,code:error.code});await wait(1000*retries);continue;}if(error.code==='POSTHOG_RESPONSE_SHORTENED'&&limit>1){limit=Math.max(1,Math.floor(limit/2));continue;}throw Object.assign(Error('Hemily '+kind+' page at '+offset+': '+error.message),{code:error.code,stream:kind,offset});}
+   retries=0;if(page.length>limit)throw Error('Invalid page length');rows.push(...page);onPage({kind,offset,limit,rows:page.length});
+   if(page.length<limit)return rows;offset+=page.length;
+  }
+  throw Error('Export page limit reached');
+ }
+ // Avoid overlapping expensive record scans on the MCP connection.
+ const accounts=await all('account'),installations=await all('installation'),bridges=await all('bridges');
  function group(rows,width,countIndex=width-1){const out=new Map(),seen=new Set();for(const [id,...row]of rows){const key=JSON.stringify([id,...row.filter((_,i)=>i!==countIndex)]);if(seen.has(key))throw Error('Repeated pagination record');seen.add(key);if(typeof id!=='string'||row.length!==width)throw Error('Unexpected export shape');if(!out.has(id))out.set(id,[]);out.get(id).push(row)}return [...out]}
  return buildDayActivity(group(accounts,5,3),group(installations,5),bridges,generatedAt,{asOf,daysBack});
 }
