@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "timezone": "UTC",
   "definition_status": "working",
   "windows": {
-    "dau": "2 декабря",
-    "wau": "26 ноября — 2 декабря",
-    "mau": "3 ноября — 2 декабря"
+    "dau": "3 декабря",
+    "wau": "27 ноября — 3 декабря",
+    "mau": "4 ноября — 3 декабря"
   },
   "apps": [
     {
@@ -18,20 +18,16 @@
       "identity": "аккаунтов",
       "scope": "Production · без TestFlight и внутренних тестов",
       "active": {
-        "dau": 4,
-        "wau": 38,
-        "mau": 38
+        "dau": 2,
+        "wau": 40,
+        "mau": 40
       },
       "opened": {
-        "dau": 7,
-        "wau": 48,
-        "mau": 48
+        "dau": 6,
+        "wau": 50,
+        "mau": 50
       },
       "daily": [
-        {
-          "date": "2026-11-03",
-          "value": 0
-        },
         {
           "date": "2026-11-04",
           "value": 0
@@ -147,32 +143,36 @@
         {
           "date": "2026-12-02",
           "value": 4
+        },
+        {
+          "date": "2026-12-03",
+          "value": 2
         }
       ],
-      "outcome": "Завершённый ответ получили 4 аккаунта; зарегистрировано 16 завершений ответа.",
+      "outcome": "Завершённые ответы: 18 · аккаунтов с ответом: 2.",
       "retention": {
         "scope": "Аккаунты Hemily · production",
         "anchor": "Первый завершённый разговор → повторный завершённый разговор ровно через N календарных дней UTC.",
         "cohort_window": "Последние 90 дней; только зрелые когорты.",
         "d1": {
-          "value": 5.714285714285714,
+          "eligible": 37,
           "returned": 2,
-          "eligible": 35
+          "value": 5.405405405405405
         },
         "d7": {
-          "value": null,
+          "eligible": 0,
           "returned": 0,
-          "eligible": 0
+          "value": null
         },
         "d30": {
-          "value": null,
+          "eligible": 0,
           "returned": 0,
-          "eligible": 0
+          "value": null
         }
       },
       "source_url": "https://us.posthog.com/project/706459/data-catalog/metrics/hemily_request_accounts_v1_production",
       "retention_url": "https://us.posthog.com/project/706459/data-catalog/metrics/hemily_calendar_retention_v1_production",
-      "measured_as_of": "2026-12-02"
+      "measured_as_of": "2026-12-03"
     },
     {
       "id": "fit_journal",
@@ -183,20 +183,16 @@
       "identity": "идентичностей PostHog",
       "scope": "Google Play release + iOS release без TestFlight; канал iOS неизвестен. Внутренние тесты исключены.",
       "active": {
-        "dau": 25,
-        "wau": 90,
-        "mau": 128
+        "dau": 21,
+        "wau": 88,
+        "mau": 130
       },
       "opened": {
-        "dau": 74,
-        "wau": 313,
-        "mau": 569
+        "dau": 86,
+        "wau": 338,
+        "mau": 616
       },
       "daily": [
-        {
-          "date": "2026-11-03",
-          "value": 0
-        },
         {
           "date": "2026-11-04",
           "value": 0
@@ -312,13 +308,17 @@
         {
           "date": "2026-12-02",
           "value": 25
+        },
+        {
+          "date": "2026-12-03",
+          "value": 21
         }
       ],
-      "outcome": "25 пользователей записывали подходы; всего сохранено 612 подходов.",
+      "outcome": "Записывали подходы: 21 пользователей · событий записи подхода: 443.",
       "retention": {
         "scope": "Только Google Play release · без эмуляторов, sideload и внутренних тестов",
         "anchor": "Первый записанный подход → запись подхода ровно через N календарных дней UTC.",
-        "cohort_window": "Первое действие: 23 октября — 2 декабря. Для каждого горизонта включены только зрелые когорты.",
+        "cohort_window": "Первое действие: 23 октября 2026 — 3 декабря. Для каждого горизонта включены только зрелые когорты.",
         "d1": {
           "eligible": 21,
           "returned": 4,
@@ -336,7 +336,7 @@
         }
       },
       "source_url": "https://us.posthog.com/project/706459",
-      "measured_as_of": "2026-12-02"
+      "measured_as_of": "2026-12-03"
     },
     {
       "id": "stock_pulse",
@@ -347,20 +347,16 @@
       "identity": "идентичностей PostHog",
       "scope": "Google Play release + iOS release без TestFlight; канал iOS неизвестен. Внутренние тесты исключены.",
       "active": {
-        "dau": 28,
-        "wau": 80,
-        "mau": 161
+        "dau": 39,
+        "wau": 98,
+        "mau": 178
       },
       "opened": {
-        "dau": 110,
-        "wau": 270,
-        "mau": 468
+        "dau": 116,
+        "wau": 287,
+        "mau": 496
       },
       "daily": [
-        {
-          "date": "2026-11-03",
-          "value": 0
-        },
         {
           "date": "2026-11-04",
           "value": 0
@@ -476,17 +472,21 @@
         {
           "date": "2026-12-02",
           "value": 28
+        },
+        {
+          "date": "2026-12-03",
+          "value": 39
         }
       ],
-      "outcome": "28 пользователей смотрели сигналы; выполнена 191 загрузка деталей.",
+      "outcome": "Смотрели детали сигналов: 39 пользователей · загрузок деталей: 245.",
       "retention": {
         "scope": "Только Google Play release · без эмуляторов, sideload и внутренних тестов",
         "anchor": "Первая загрузка деталей сигнала → загрузка деталей ровно через N календарных дней UTC.",
-        "cohort_window": "Первое действие: 23 октября — 2 декабря. Для каждого горизонта включены только зрелые когорты.",
+        "cohort_window": "Первое действие: 23 октября 2026 — 3 декабря. Для каждого горизонта включены только зрелые когорты.",
         "d1": {
-          "eligible": 52,
+          "eligible": 53,
           "returned": 4,
-          "value": 7.6923076923076925
+          "value": 7.547169811320755
         },
         "d7": {
           "eligible": 43,
@@ -500,7 +500,7 @@
         }
       },
       "source_url": "https://us.posthog.com/project/706459",
-      "measured_as_of": "2026-12-02"
+      "measured_as_of": "2026-12-03"
     }
   ],
   "subscriptions": {
@@ -541,5 +541,5 @@
       }
     }
   },
-  "generated_at": "2026-12-03T07:15:41.778Z"
+  "generated_at": "2026-12-04T09:15:17Z"
 }
